@@ -98,10 +98,155 @@ This current invention centers around a specialized drone engineered to address 
 
 What sets this innovation apart is its ability to enhance safety and efficiency by delegating these hazardous tasks to drones. By deploying these drones in high-risk regions like military borders, where the potential for conflict exists, it enables the proactive detection and elimination of landmines. This not only reduces the risks associated with landmine removal but also contributes to the overall safety and security of such areas. In essence, this innovation represents a significant advancement in addressing the ongoing threat of landmines and offers a more secure and efficient approach to landmine detection and removal in dangerous environments.
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_1.png)
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_1.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 1 :</b> is a configuration example diagram of a detection drone according to the present invention.
+</p>
 
-<small>**Figure 1 :** is a configuration example diagram of a detection drone according to the present invention.<small>
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_2.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 2 :</b> is a configuration example diagram of a removal drone according to the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_3.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 3 :</b> is a perspective view of the explosives in the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_4.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 4 :</b> is a block diagram of the explosives of the present invention.
+</p>
+
+**Method for detecting and removing land mines using drones [8]:**
+The current invention is centered on a method designed for the identification and eradication of landmines, whether they are on the surface or buried beneath the ground. More specifically, it focuses on a method that employs drones to detect and remove landmines. In this approach, a detection drone responsible for pinpointing landmines and a removal drone tasked with eliminating the identified landmines function as a single aircraft. This innovative approach transfers tasks that are inherently perilous for humans, such as landmine detection and removal, to the capabilities of drones.
+
+What distinguishes this method is its capacity to enhance safety and efficiency by delegating these hazardous responsibilities to drones. By deploying these drones to high-risk zones like military borders where the potential for conflict exists, they are empowered to detect and eliminate landmines. This not only minimizes the risks associated with landmine handling but also contributes to the overall safety and security of such areas. In essence, this method signifies a significant advancement in addressing the ongoing threat of landmines and offers a more secure and efficient approach to landmine detection and removal in dangerous environments.
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_5.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 5 :</b> is a schematic diagram of configuration for detection and removal drones according to the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_6.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 6 :</b> is a schematic diagram of configuration for detection and removal drones according to the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_7.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 7 :</b> is a schematic view showing the structure of the removing drones according to the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_8.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 8 :</b> is a view showing a configuration example of a storage box and a shock absorber according to the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_9.png" height="256">
+</p>
+<p align="center">
+  <b>Figure 9 :</b> is a schematic diagram of an embodiment of the present invention.
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_10.png" height="256">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/assets/figure_11.png" height="256">
+</p>
+<p align="center">
+  <b>Figures 10 & 11 :</b> show examples of the present invention.
+</p>
+
+**Custom drone with Arduino Mega 2560 [9]:**
+
+Description: Build a customized drone for specific applications, such as mine detection, aerial mapping, or environmental monitoring. The Arduino Mega 2560 will serve as the flight controller and central processing unit for integrating various sensors and achieving autonomous flight capabilities. Customize the drone’s hardware and software to meet your specific project requirements.
+
+**Features:**
+* Hardware Customization: You can integrate specialized sensors like cameras, LiDAR, or gas detectors, depending on your application.
+* Autonomous Flight: Implement mission planning and autonomous flight capabilities for data collection or specific tasks.
+* Data Processing: Process and analyze data collected during drone missions to derive actionable insights.
+* Versatility: The Arduino Mega 2560 offers a large number of I/O pins for sensor and peripheral integration, making it suitable for a wide range of applications.
+
+**Summary - Why use Arduino Mega 2560:**
+1. **Versatility:** The Arduino Mega 2560 provides a high number of digital and analogue I/O pins, allowing you to integrate a wide range of sensors and peripherals for specialized drone applications.
+2. **Customization:** Having the flexibility to tailor the drone to specific needs, whether it’s for mine detection, environmental monitoring, aerial mapping, or any other task.
+3. **Open Source:** Arduino is an open-source platform, which means a wealth of online resources, libraries, and communities for support and development can be accessed.
+4. **Learning Opportunities:** Working with the Arduino Mega 2560 on custom drone projects offers excellent opportunities for learning about drone technology, sensor integration, and autonomous control.
+5. **Cost-Effective:** Using the Arduino Mega 2560 can be a cost-effective option for building a custom drone, especially if the board is already available or if it is preferred to use an affordable and widely available microcontroller.
+6. **Scalability:** It can be given a start as a relatively simple project and progressively more features and sensors can be added.
+
+**Note:** While the Arduino Nano option is suitable for smaller drone projects, it may have limitations in terms of processing power and I/O pins compared to larger Arduino boards like the Mega 2560. Therefore, it’s essential to choose projects that align with the Nano’s capabilities and limitations.
+
+**Detailed comparisons:**
+**Arduino Nano:**
+* **Pros:**
+1. Compact Size: The Arduino Nano is small and lightweight, making it ideal for smaller-sized drones with limited space for components.
+2. Affordable: It’s a cost-effective option, which is great for hobbyist or budget-friendly projects.
+3. Lightweight: Nano drones are typically lightweight, which can be advantageous for indoor flight or applications where weight matters.
+4. Aerial Imaging: Suited for applications like aerial photography and surveillance, as it can easily accommodate a small camera.
+5. Learning and Experimentation: Ideal for beginners or those looking to learn about drone technology and programming.
+6. Indoor and Outdoor Use: Depending on the project design, Nano drones can be flown both indoors and outdoors, providing flexibility for various applications.
+* **Cons:**
+1. Limited I/O Pins: The Nano has a limited number of I/O pins compared to larger Arduino boards, which may restrict the number of sensors and peripherals it can integrate.
+2. Processing Power: It has less processing power compared to the Mega 2560, which can limit the complexity of the drone’s operations and control.
+3. Customization: Limited room for adding multiple sensors and components, making it less suitable for highly customized and complex drone projects.
+
+**Arduino Mega 2560:**
+* **Pros:**
+1. Versatile I/O Pins: The Arduino Mega 2560 offers a large number of digital and analog I/O pins, enabling extensive sensor and peripheral integration for a wide range of drone applications.
+2. Processing Power: It has more processing power and memory, allowing for complex flight control algorithms and data processing.
+3. Customization: Suitable for highly customized drone projects, as it can accommodate a wide variety of sensors and peripherals.
+4. Open Source Support: Arduino’s open-source community and resources offer extensive support for project development and troubleshooting.
+5. Learning Opportunities: Working with the Mega 2560 provides opportunities for in-depth learning about drone technology, electronics, and programming.
+* **Cons:**
+1. Larger Size and Weight: The Arduino Mega 2560 is larger and heavier than the Nano, potentially impacting drone agility and maneuverability.
+2. Higher Cost: It is generally more expensive than the Nano, which can be a consideration for budget-conscious projects.
+3. Limited Suitability for Nano Drones: Due to its larger size, it may not be practical for nano or micro drone designs where compactness is essential.
+
+We will be using the Arduino Mega 2560 in our project.
 
 # **8. Conclusion**
+In conclusion, the study aims to design a modular mine detector suitable for rotary-wing unmanned aerial vehicles, with the goal of accelerating and improving the reliability of minesweeping operations. This innovative approach of conducting minesweeping operations from the air presents several advantages over traditional land-based methods, such as minimizing the risk of land vehicles triggering mines, enhancing the secrecy of military operations, and reducing the potential for material damage caused by mine explosions.
+
+The review of existing commercial products, such as specialized drones for detecting and removing landmines, highlights the growing interest in leveraging drone technology for mine detection and removal. These solutions offer significant advancements in safety, efficiency, and overall security, particularly in high-risk regions and military border areas.
+
+Regarding programming languages and software stacks, C/C++ and Python are identified as essential for low-level firmware development, high-level scripting, data processing, and communication with ground stations. Additionally, open-source flight control software platforms like ArduPilot provide flexibility and extensive sensor support for drone control systems.
+
+In summary, the study’s exploration of existing technologies, commercial products, and ESP modules, along with an understanding of relevant programming languages and software stacks, serves as a foundation for the development of a cost-effective, high-quality rotary-wing aircraft for mine detection in military applications. The integration of these technologies and the collaboration of mechanical engineers, software engineers, and computer engineers offer promising potential for addressing the challenges of aerial minesweeping in the 21st century.
 
 # **9. References**
+1. “ESPcopter: A Programmable, Networkable Micro Drone Based on ESP8266,” Espressif Systems.
+* This source provides detailed information about the ESPcopter, a drone based on the ESP8266 module. It discusses the drone’s features, capabilities, and potential applications, particularly in the field of education.
+2. “Comparison of ESP32 Models,” Gist.
+* This source offers a comprehensive comparison of various ESP32 models. It covers their technical specifications, including processor type, memory, and connectivity options, providing valuable insights for those looking to choose the right ESP module for their projects.
+3. “Espressif Products Overview,” Espressif Systems.
+* This source provides an overview of the products offered by Espressif Systems, including various ESP modules. It serves as a useful reference for understanding the range of options available for IoT applications.
+4. “ESP-Drone documentation - Espressif Systems”.
+* This source provides comprehensive documentation on the ESP-Drone, an ESP32/ESP32-S2/ESP32-S3 based flying development board provided by Espressif.
+5. “ESP32 Drone | Hackaday.io”.
+* This project on Hackaday.io details the creation of a low-cost drone using the ESP32, providing insights into the challenges and solutions encountered during the build.
+6. “ESP32 LoRa Controlled Drone Engine - Instructables”.
+* This tutorial on Instructables guides you through the process of controlling a drone engine using ESP32 and LoRa, offering practical knowledge on drone hardware and software.
+7. “Drone for detecting and removing land mines”.
+* KR102299872B1
+8. “Method for detecting and removing land mines using drones”.
+* WO2019050298A1
+9. “ELEGOO Mega 2560 The Most Complete Starter Kit Tutorial”
+* Online tutorial provided by ELEGOO which makes similar guides on STEM subjects.
