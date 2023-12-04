@@ -109,4 +109,4 @@
 
 ## Safety Requirement
 
-# 4. REFERENCES
+# REFERENCES
