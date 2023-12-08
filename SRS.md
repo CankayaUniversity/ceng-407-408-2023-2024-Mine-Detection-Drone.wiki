@@ -102,11 +102,16 @@ The flexibility of the Kanban methodology enables each team member to easily see
 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b63af9d0-75c3-457c-9c55-4495bda828f2)
+
 Figure 1 Kanban Board for CENG and SENG
 
 
+
+
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e)
-<p style="text-align: center">MFigure 2 Kanban Board for ME </p>
+
+Figure 2 Kanban Board for ME 
 
 ## 2.2 User Characteristics
 
@@ -118,7 +123,7 @@ Figure 1 Kanban Board for CENG and SENG
 	2.2.2.1. Drone Operator must be an employee of the Turkish Armed Forces.
 	2.2.2.2. The Drone Operator must be able to read and understand the Turkish language as the simulation language is Turkish.
 	2.2.2.3. Drone Operator must be knowledgeable about computer usage.
-2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
+        2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
 
 
 ## 2.3 General Constraints, Assumptions, and Dependencies
@@ -142,28 +147,27 @@ Figure 1 Kanban Board for CENG and SENG
 * The system depends on accurate and timely data from mine detection sensors for effective mine identification.
 
 
-# Requirements Specification
+# 3. REQUIREMENTS SPECIFICATION
 
-## External Interface Requirements
+## 3.1 External Interface Requirements
 
-### User Interfaces
+### 3.1.1. User Interfaces
 The user interface will be worked on Windows.
-### Hardware Interfaces
+### 3.1.2. Hardware Interfaces
 In the hardware part of the project, Arduino and ESP8266 must be used. In addition, a mine sensor is required for mine detection and an ultrasonic sensor is required to adjust the height from the ground.
-### Software Interfaces
+### 3.1.3. Software Interfaces
 It is considered to use C or Python for the Arduino software used in the drone software.
-### Communications Interfaces
+### 3.1.4. Communications Interfaces
 The first interface will be between the mine sensor on the drone and the Arduino. This will serve as a communication interface enabling the transmission and processing of data collected from the sensor to the Arduino.
  
 The second interface will be established for transmitting data from the Arduino to your desktop application wirelessly. This interface will facilitate the transfer of data from the Arduino to the desktop application. 
 
-## Functional Requirements
+## 3.2 Functional Requirements
 3.2.1.	Controlling and Flying the Drone Use Case
 
  
 Use Case:
  
-
 * Start the Drone
 * Drone Takeoff
 * At Least 40 cm Height
@@ -176,10 +180,10 @@ Use Case:
 
 Diagram: 
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/133098468/d1d57dcb-3383-42fe-a75d-7de96793e454)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/641bdefa-5ce8-442f-8fb2-0afe37581daf)
 
 Figure 3 Controlling and Flying the Drone Use Case
-### Profile Management Use Case
+
 
 Brief Description:
 
@@ -208,22 +212,22 @@ Initial Step-by-Step Description:
  
 3.2.2.	Mine Sensor System Use Case 
 
+
+Use Case:
+
 * Detect the mine
 * Beeping after detecting the mine
 * Send data about detected mines
 
-Use Case:
-
-
-
 
 Diagram:
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/133098468/50663000-7c81-4a83-a9d1-5afaa895e47a)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/a872e01a-ef7a-4aa3-8535-d1d2de0eebbc)
 
 Figure 4 Mine Sensor System Use Case
 
 Brief Description:
+
 Figure 4 shows the mine sensor system scenario diagram between the sensor, Arduino, pilot and drone operator. The sensor can detect the mine and beep after detecting the mine functions. On the other hand, Arduino executes the send data about detected mines functions and transfers it to the drone operator. The drone operator going to see the locations of the detected mines by the desktop application on his/her computer. 
 
 Initial Step-By-Step Description:
@@ -236,7 +240,7 @@ Initial Step-By-Step Description:
     * Location of the detected mine
 
 
-## Performance Requirement
+## 3.3 Performance Requirement
 This section outlines the performance criteria that the Mine Detection Drone Project must meet to ensure efficient and effective operation. Performance requirements address the responsiveness, reliability, and scalability of the system.
 
 Mine Detection Response Time:
@@ -257,15 +261,16 @@ The communication link between the drone and the control center must be reliable
 These performance requirements collectively contribute to the successful implementation of the Mine Detection Drone Project, ensuring that the system operates with high efficiency, reliability, and accuracy in diverse operational scenarios.
 
 
-## Software System Attributes
+## 3.4 Software System Attributes
 
-### Portability
+### 3.4.1. Portability
+
 Remote Operation Capability: Allowing authorized pilots to operate the drone from diverse locations. 
 
 Sensor Compatibility: Ensure that the system can integrate seamlessly with different sensors and detection tools for mine identification. Define standard communication protocols for sensors to guarantee compatibility with the mine detection software.
 
 
-### Performance
+### 3.4.2. Performance
 * If the mine detection sensor has not detected a mine, the sensor should not beep.
 * The drone should not allow the distance between it and the ground to be less than 40 cm.
 * When the drone detects a mine, it must transmit the location of the mine accurately and quickly.
@@ -276,7 +281,7 @@ Sensor Compatibility: Ensure that the system can integrate seamlessly with diffe
 * The mines in the region must be completely identified.
 
 
-### Usability
+### 3.4.3. Usability
 Intuitive User Interface: A user interface that is intuitive and user-friendly, ensuring that operators can easily navigate and understand the controls without extensive training [2]. 
 
 Clear Feedback and Alerts: Provide clear and immediate feedback to drone operators about the status of the drone, mine detection results, and any potential issues. Implement alert mechanisms for critical situations [4]. 
@@ -286,11 +291,11 @@ Consistent Terminology: Consistency in the use of terminology across the user in
 Error Handling: Effective error-handling mechanisms that provide clear information about errors, suggest resolutions, and guide users in resolving issues during operation.
 
 
-### Adaptability
+### 3.4.4. Adaptability
 Policy and Regulation Compliance: Build adaptability into the system to accommodate changes in policies, regulations, or standards related to mine detection and drone operations, ensuring ongoing compliance.
-### Scalability
+### 3.4.5. Scalability
 Since only one participant uses the system at a time, there is no scalability requirement.
-## Safety Requirement
+## 3.5 Safety Requirement
 
 Collision Avoidance [3]: 
 Implement collision avoidance systems to prevent the drone from colliding with obstacles, terrain, or other aircraft during operation.
