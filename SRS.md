@@ -70,10 +70,10 @@ Seamless | Smoothly continuous or flowing; having   no interruptions, gaps, or i
 Proximity | Nearness in space, time, or   relationship; the state of being close to something or someone in distance or   time.
 
 ## Definitions, Acronyms, and Abbreviations
-•        SRS : Software Requirements Specification
-•	 ESP : Electronic Stability Program
-•	 IEEE : Institute of Engineers and Everyone Else
-•	 GPS : Global Positioning System
+•        SRS : Software Requirements Specification /n
+•	 ESP : Electronic Stability Program /n
+•	 IEEE : Institute of Engineers and Everyone Else /n
+•	 GPS : Global Positioning System /n
 
 ## References
 1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
