@@ -73,8 +73,11 @@ Proximity | Nearness in space, time, or relationship; the state of being close t
 
 ## 1.4 Definitions, Acronyms, and Abbreviations
 SRS: Software Requirements Specification 
+
 ESP: Electronic Stability Program 
+
 IEEE: Institute of Engineers and Everyone Else 
+
 GPS: Global Positioning System
 
 ## 1.5 References
@@ -127,19 +130,15 @@ Figure 2 Kanban Board for ME
 
 ### 2.3.1. Constraints
 
-•	Compliance with aviation regulations, as outlined by relevant authorities, must be strictly adhered to.
-
-•	Any legal constraints regarding the use of drones and mine detection technologies must be considered and followed.
+* Compliance with aviation regulations, as outlined by relevant authorities, must be strictly adhered to.
+* Any legal constraints regarding the use of drones and mine detection technologies must be considered and followed.
 
 ### 2.3.2. Assumptions
 
-•	It is assumed that pilots have a basic understanding of drone operation and control. The person operating the drone should possess a license and certification to fly the drone.
-
-•	The system assumes a stable and interference-free operating environment for optimal drone performance.
-
-•	It is assumed that data provided by mine detection sensors is accurate.
-
-•	Drone operators are expected to trust the accuracy of mine location information provided by the system.
+* It is assumed that pilots have a basic understanding of drone operation and control. The person operating the drone should possess a license and certification to fly the drone.
+* The system assumes a stable and interference-free operating environment for optimal drone performance.
+* It is assumed that the data provided by mine detection sensors is accurate.
+* Drone operators are expected to trust the accuracy of mine location information provided by the system.
 
 ### 2.3.3 Dependencies
 
