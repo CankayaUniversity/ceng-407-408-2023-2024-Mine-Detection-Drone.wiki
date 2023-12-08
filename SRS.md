@@ -106,7 +106,7 @@ Figure 1 Kanban Board for CENG and SENG
 
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e)
-Figure 2 Kanban Board for ME
+<p style="text-align: center">MFigure 2 Kanban Board for ME </p>
 
 ## 2.2 User Characteristics
 
