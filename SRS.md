@@ -201,17 +201,24 @@ Initial Step-by-Step Description:
 
 1.	The pilot must start the drone.
 2.	The drone takeoff should be initiated by the pilot.
+
     2.1.	The drone needs to reach at least an altitude of 40 cm above the ground.
+
     2.2.	This operation is controlled by distance sensors.
 3.	The drone is navigated within the designated area by the pilot.
+
     3.1.	The pilot moves the drone such as right, left, up and down using the controller.
+
     3.2.	During the movement, the pilot will ensure that the drone remains at a distance of more than 40 cm above the surface.
 4.	During the flight, the pilot can adjust the speed of the drone.
+
     4.1.	The speed control will be adjusted using a button on the controller.
 5.	Mines are detected using the mine detection sensor mounted on the drone.
 6.	When a mine is detected, the sensor sounds off.
+
     6.1.	If the drone is at a distance where the sensor's sound cannot be heard, the drone operator will still be able to view the locations of the detected mines through our application on their computer.
 7.	When a mine is detected, the locations of the detected mines are sent to the drone operator.
+
     7.1.	The received locations are displayed on the interface designed for the drone operator.
 8.	When all operations are completed and the desired area has been scanned, the pilot must ensure a safe landing for the drone.
 
