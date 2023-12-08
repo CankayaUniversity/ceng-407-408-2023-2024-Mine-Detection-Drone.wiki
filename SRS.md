@@ -1,6 +1,6 @@
 # Table of Contents
-- ## [1.Introduction](#introduction)
-  - [Purpose](#purpose)
+- ## [1. Introduction](#introduction)
+  - [1.1 Purpose](#purpose)
   - [Scope of Project](#scope-of-project)
   - [Glossary](#glossary)
   - [Definitions, Acronyms, and Abbreviations](#definitions-acronyms-and-abbreviations)
