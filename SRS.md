@@ -226,10 +226,10 @@ Initial Step-By-Step Description:
 
 1.	The drone conducts mine detection by using the mine detection sensor.
 2.	If mines are detected by the sensor during the area scan, the sensor starts beeping.
-2.1.	Even if the drone is at a distance where the pilot cannot hear the beeping of the mine sensor, the operator will still be able to view information regarding the detected mines through the desktop application.
+    2.1.	Even if the drone is at a distance where the pilot cannot hear the beeping of the mine sensor, the operator will still be able to view information regarding the detected mines through the desktop application.
 3.	After mine detection, information regarding the presence of mines is sent to the Arduino used in the drone software.
 4.	Arduino sends data related to the detected mines to the drone operator.
-4.1.	Location of the detected mine
+    4.1.	Location of the detected mine
 
 
 ## Performance Requirement
@@ -274,8 +274,11 @@ Sensor Compatibility: Ensure that the system can integrate seamlessly with diffe
 
 ### Usability
 Intuitive User Interface: A user interface that is intuitive and user-friendly, ensuring that operators can easily navigate and understand the controls without extensive training [2]. 
+
 Clear Feedback and Alerts: Provide clear and immediate feedback to drone operators about the status of the drone, mine detection results, and any potential issues. Implement alert mechanisms for critical situations [4]. 
+
 Consistent Terminology: Consistency in the use of terminology across the user interface to avoid confusion and ensure a cohesive user experience.
+
 Error Handling: Effective error-handling mechanisms that provide clear information about errors, suggest resolutions, and guide users in resolving issues during operation.
 
 
