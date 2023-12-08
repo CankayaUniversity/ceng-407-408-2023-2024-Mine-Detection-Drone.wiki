@@ -1,5 +1,5 @@
 # Table of Contents
-- [1. INTRODUCTION](#1.-introduction)
+- [1. INTRODUCTION](#introduction)
   - [1.1 Purpose](#purpose)
   - [1.2 Scope of Project](#scope-of-project)
   - [1.3 Glossary](#glossary)
@@ -78,12 +78,12 @@ IEEE: Institute of Engineers and Everyone Else
 GPS: Global Positioning System
 
 ## 1.5 References
-1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
-2.	Perforce “ How to Write a Software Requirements Specification (SRS Document) “ ,December 16 2021.
+1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998, vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
+2.	Perforce “ How to Write a Software Requirements Specification (SRS Document) “, December 16, 2021.
 
 ## 1.6 Overview of the Document
 This document is organized into several sections detailing the software requirements for the Mine Detection Drone Project. It includes the project's scope, objectives, functional and non-functional requirements, constraints, and system architecture, among others. Each section provides essential information crucial to the development and successful implementation of the software for the aerial vehicle. 
-# Overall Description
+# 2. Overall Description
 
 ## 2.1 Product Perspective
 Our project of a mine detection aerial vehicle is developed to ensure human safety and detect mines. Initially, the aim is to plan the necessary calculations for the flight capability of the aerial vehicle and software processes ensuring its maneuverability. Subsequently, the intention is to remotely lift the aerial vehicle from a secure area and transport it to the designated zone to commence the mine scanning process. For these procedures, the user interface design will be executed using appropriate interface design software.
@@ -101,6 +101,8 @@ We prefer Kanban, a Scrum-like methodology, to manage our project efficiently an
 During our regular meetings held every week, we discuss the project's progress, pending tasks, the status of work, and their priorities. Using task cards on the Kanban board, we track every stage of the project step by step and easily identify completed tasks. This facilitates task monitoring, priority setting, and task allocation among team members. 
 
 The flexibility of the Kanban methodology enables each team member to easily see their tasks and progress, thereby contributing to the overall advancement of the project. The Kanban board we review during our weekly meetings provides a clear overview of the status of tasks and the general direction of the project. This methodology aims to enhance intra-team communication while ensuring that the project progresses on time and as planned.
+
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b63af9d0-75c3-457c-9c55-4495bda828f2)
 Figure 1 Kanban Board for CENG and SENG
 
@@ -124,16 +126,27 @@ Figure 2 Kanban Board for ME
 ## 2.3 General Constraints, Assumptions, and Dependencies
 
 ### 2.3.1. Constraints
+
 •	Compliance with aviation regulations, as outlined by relevant authorities, must be strictly adhered to.
+
 •	Any legal constraints regarding the use of drones and mine detection technologies must be considered and followed.
+
 ### 2.3.2. Assumptions
+
 •	It is assumed that pilots have a basic understanding of drone operation and control. The person operating the drone should possess a license and certification to fly the drone.
+
 •	The system assumes a stable and interference-free operating environment for optimal drone performance.
+
 •	It is assumed that data provided by mine detection sensors is accurate.
+
 •	Drone operators are expected to trust the accuracy of mine location information provided by the system.
+
 ### 2.3.3 Dependencies
+
 •	The system is dependent on the availability and proper functioning of hardware components, including Arduino, ESP8266, mine sensors, and ultrasonic sensors.
+
 •	The communication between the drone and the user interface is dependent on stable and reliable communication interfaces.
+
 •	The system depends on accurate and timely data from mine detection sensors for effective mine identification.
 
 
@@ -171,9 +184,10 @@ Diagram:
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/133098468/d1d57dcb-3383-42fe-a75d-7de96793e454)
 Figure 3 Controlling and Flying the Drone Use Case
 ### Profile Management Use Case
+
 Brief Description:
 
-Figure 3 shows the controlling and flying scenario diagram between pilot, drone and drone operator. The pilot can execute the Start the drone, drone takeoff, controlling the drone after takeoff, control the speed of drone, and stop the drone functions to use and control the drone. The drone can perform the functions of mine detection with mine detection sensor and send the locations of the mines to the drone operator.
+Figure 3 shows the controlling and flying scenario diagram between the pilot, drone, and drone operator. The pilot can execute the Start of the drone, drone takeoff, control the drone after takeoff, control the speed of the drone, and stop the drone functions to use and control the drone. The drone can perform the functions of mine detection with a mine detection sensor and send the locations of the mines to the drone operator.
 Initial Step-by-Step Description:
 
 1.	The pilot must start the drone.
