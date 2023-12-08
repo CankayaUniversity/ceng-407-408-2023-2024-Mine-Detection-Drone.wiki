@@ -40,11 +40,9 @@
 ## 1.1 Purpose
 This Software Requirements Document (SRS) defines the software requirements of the Mine detection project, focusing on the design and functionality of the drone used for safe mine detection. This project aims to safely detect mines using a drone controlled by the pilot and convey information about the detected mines to the drone operator. The project's purposes include: 
 
-•	Accurately processing and presenting mine detection data to drone operators. 
-
-•	Ensuring control and management of the drone used for mine detection. 
-
-•	Supporting the operator in controlling the drone safely.
+* Accurately processing and presenting mine detection data to drone operators. 
+* Ensuring control and management of the drone used for mine detection. 
+* Supporting the operator in controlling the drone safely.
 
 ## 1.2 Scope of Project
 In military operations, mines have been used for various purposes such as slowing down operations, causing material damage to enemy forces, and inflicting casualties. However, due to the lack of a mine detector that provides definite results and the slow and hazardous nature of ground-based scans, the significance of using drones for mine detection has emerged. This study aims to design a modular mine detector compatible with rotary-wing unmanned drones.
@@ -72,13 +70,10 @@ Seamless | Smoothly continuous or flowing; having no interruptions, gaps, or irr
 Proximity | Nearness in space, time, or relationship; the state of being close to something or someone in distance or time.
 
 ## 1.4 Definitions, Acronyms, and Abbreviations
-SRS: Software Requirements Specification 
-
-ESP: Electronic Stability Program 
-
-IEEE: Institute of Engineers and Everyone Else 
-
-GPS: Global Positioning System
+* SRS: Software Requirements Specification 
+* ESP: Electronic Stability Program 
+* IEEE: Institute of Engineers and Everyone Else 
+* GPS: Global Positioning System
 
 ## 1.5 References
 1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998, vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
@@ -142,11 +137,9 @@ Figure 2 Kanban Board for ME
 
 ### 2.3.3 Dependencies
 
-•	The system is dependent on the availability and proper functioning of hardware components, including Arduino, ESP8266, mine sensors, and ultrasonic sensors.
-
-•	The communication between the drone and the user interface is dependent on stable and reliable communication interfaces.
-
-•	The system depends on accurate and timely data from mine detection sensors for effective mine identification.
+* The system is dependent on the availability and proper functioning of hardware components, including Arduino, ESP8266, mine sensors, and ultrasonic sensors.
+* The communication between the drone and the user interface is dependent on stable and reliable communication interfaces.
+* The system depends on accurate and timely data from mine detection sensors for effective mine identification.
 
 
 # Requirements Specification
@@ -160,7 +153,8 @@ In the hardware part of the project, Arduino and ESP8266 must be used. In additi
 ### Software Interfaces
 It is considered to use C or Python for the Arduino software used in the drone software.
 ### Communications Interfaces
-The first interface will be between the mine sensor on the drone and the Arduino. This will serve as a communication interface enabling the transmission and processing of data collected from the sensor to the Arduino. 
+The first interface will be between the mine sensor on the drone and the Arduino. This will serve as a communication interface enabling the transmission and processing of data collected from the sensor to the Arduino.
+ 
 The second interface will be established for transmitting data from the Arduino to your desktop application wirelessly. This interface will facilitate the transfer of data from the Arduino to the desktop application. 
 
 ## Functional Requirements
@@ -170,23 +164,15 @@ The second interface will be established for transmitting data from the Arduino 
 Use Case:
  
 
-•	Start the Drone
-
-•	Drone Takeoff
-
-•	At Least 40 cm Height
-
-•	Drone Guidance
-
-•	Control the Speed of Drone
-
-•	Mine Detection with sensor
-
-•	Sensor Beeping
-
-•	Send the Location of the mines
-
-•	Stop the Drone
+* Start the Drone
+* Drone Takeoff
+* At Least 40 cm Height
+* Drone Guidance
+* Control the Speed of Drone
+* Mine Detection with sensor
+* Sensor Beeping
+* Send the Location of the mines
+* Stop the Drone
 
 Diagram: 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/133098468/d1d57dcb-3383-42fe-a75d-7de96793e454)
@@ -196,28 +182,22 @@ Figure 3 Controlling and Flying the Drone Use Case
 Brief Description:
 
 Figure 3 shows the controlling and flying scenario diagram between the pilot, drone, and drone operator. The pilot can execute the Start of the drone, drone takeoff, control the drone after takeoff, control the speed of the drone, and stop the drone functions to use and control the drone. The drone can perform the functions of mine detection with a mine detection sensor and send the locations of the mines to the drone operator.
+
 Initial Step-by-Step Description:
 
 1.	The pilot must start the drone.
 2.	The drone takeoff should be initiated by the pilot.
-
     2.1.	The drone needs to reach at least an altitude of 40 cm above the ground.
-
     2.2.	This operation is controlled by distance sensors.
 3.	The drone is navigated within the designated area by the pilot.
-
     3.1.	The pilot moves the drone such as right, left, up and down using the controller.
-
     3.2.	During the movement, the pilot will ensure that the drone remains at a distance of more than 40 cm above the surface.
 4.	During the flight, the pilot can adjust the speed of the drone.
-
     4.1.	The speed control will be adjusted using a button on the controller.
 5.	Mines are detected using the mine detection sensor mounted on the drone.
 6.	When a mine is detected, the sensor sounds off.
-
     6.1.	If the drone is at a distance where the sensor's sound cannot be heard, the drone operator will still be able to view the locations of the detected mines through our application on their computer.
 7.	When a mine is detected, the locations of the detected mines are sent to the drone operator.
-
     7.1.	The received locations are displayed on the interface designed for the drone operator.
 8.	When all operations are completed and the desired area has been scanned, the pilot must ensure a safe landing for the drone.
 
@@ -226,9 +206,9 @@ Initial Step-by-Step Description:
  
 3.2.2.	Mine Sensor System Use Case 
 
-•	Detect the mine
-•	Beeping after detecting the mine
-•	Send data about detected mines
+* Detect the mine
+* Beeping after detecting the mine
+* Send data about detected mines
 
 Use Case:
 
@@ -240,7 +220,7 @@ Diagram:
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/133098468/50663000-7c81-4a83-a9d1-5afaa895e47a)
 Figure 4 Mine Sensor System Use Case
 Brief Description:
-Figure 4 shows the mine sensor system scenario diagram between the sensor, Arduino, pilot and drone operator. The sensor can perform detect the mine and beeping after detect the mine functions. On the other hand, Arduino executes the send data about detected mines functions and transfers it to the drone operator. The drone operator going to see the locations of the detected mines by the desktop application on his/her computer. 
+Figure 4 shows the mine sensor system scenario diagram between the sensor, Arduino, pilot and drone operator. The sensor can perform detect the mine and beep after detecting the mine functions. On the other hand, Arduino executes the send data about detected mines functions and transfers it to the drone operator. The drone operator going to see the locations of the detected mines by the desktop application on his/her computer. 
 
 Initial Step-By-Step Description:
 
@@ -263,7 +243,7 @@ Mine Detection Accuracy:
 The mine detection system must exhibit a high level of accuracy in identifying and locating mines within the designated area.
 User Interface Responsiveness [1]: 
 The user interface should respond promptly to drone operator inputs, providing a seamless experience for controlling and monitoring the drone.
-Communication with Control Center:
+Communication with the Control Center:
 The communication link between the drone and the control center must be reliable to ensure continuous monitoring and coordination.
 
 These performance requirements collectively contribute to the successful implementation of the Mine Detection Drone Project, ensuring that the system operates with high efficiency, reliability, and accuracy in diverse operational scenarios.
@@ -278,14 +258,14 @@ Sensor Compatibility: Ensure that the system can integrate seamlessly with diffe
 
 
 ### Performance
-•	If the mine detection sensor has not detected a mine, the sensor should not beep.
-•	The drone should not allow the distance between it and the ground to be less than 40 cm.
-•	When the drone detects a mine, it must transmit the location of the mine accurately and quickly.
-•	Drone flight should be stable and controlled.
-•	There should be no delay in communication between the controller and the drone.
-•	The drone must respond fully to the pilot's commands.
-•	The landing and take-off of the drone should be smooth.
-•	The mines in the region must be completely identified.
+* If the mine detection sensor has not detected a mine, the sensor should not beep.
+* The drone should not allow the distance between it and the ground to be less than 40 cm.
+* When the drone detects a mine, it must transmit the location of the mine accurately and quickly.
+* Drone flight should be stable and controlled.
+* There should be no delay in communication between the controller and the drone.
+* The drone must respond fully to the pilot's commands.
+* The landing and take-off of the drone should be smooth.
+* The mines in the region must be completely identified.
 
 
 ### Usability
