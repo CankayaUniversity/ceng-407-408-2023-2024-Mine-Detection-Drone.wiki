@@ -116,9 +116,9 @@ Figure 2 Kanban Board for ME
 ## 2.2 User Characteristics
 
 ### 2.2.1 Pilot
-	2.2.1.1. The Pilot must be an employee of the Turkish Armed Forces.
-	2.2.1.2. The Pilot must be able to read and understand the Turkish language as the simulation language is Turkish.
-	2.2.1.3. The pilot must possess knowledge of first-aid and medical intervention techniques.
+        2.2.1.1. The Pilot must be an employee of the Turkish Armed Forces.
+        2.2.1.2. The Pilot must be able to read and understand the Turkish language as the simulation language is Turkish.
+        2.2.1.3. The pilot must possess knowledge of first-aid and medical intervention techniques.
 ### 2.2.2 Drone Operator
         2.2.2.1. Drone Operator must be an employee of the Turkish Armed Forces.
         2.2.2.2. The Drone Operator must be able to read and understand the Turkish language as the simulation language is Turkish.
