@@ -172,14 +172,23 @@ Use Case:
  
 
 •	Start the Drone
+
 •	Drone Takeoff
+
 •	At Least 40 cm Height
+
 •	Drone Guidance
+
 •	Control the Speed of Drone
+
 •	Mine Detection with sensor
+
 •	Sensor Beeping
+
 •	Send the Location of the mines
+
 •	Stop the Drone
+
 Diagram: 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/133098468/d1d57dcb-3383-42fe-a75d-7de96793e454)
 Figure 3 Controlling and Flying the Drone Use Case
@@ -192,18 +201,18 @@ Initial Step-by-Step Description:
 
 1.	The pilot must start the drone.
 2.	The drone takeoff should be initiated by the pilot.
-2.1.	The drone needs to reach at least an altitude of 40 cm above the ground.
-2.2.	This operation is controlled by distance sensors.
+    2.1.	The drone needs to reach at least an altitude of 40 cm above the ground.
+    2.2.	This operation is controlled by distance sensors.
 3.	The drone is navigated within the designated area by the pilot.
-3.1.	The pilot moves the drone such as right, left, up and down using the controller.
-3.2.	During the movement, the pilot will ensure that the drone remains at a distance of more than 40 cm above the surface.
+    3.1.	The pilot moves the drone such as right, left, up and down using the controller.
+    3.2.	During the movement, the pilot will ensure that the drone remains at a distance of more than 40 cm above the surface.
 4.	During the flight, the pilot can adjust the speed of the drone.
-4.1.	The speed control will be adjusted using a button on the controller.
+    4.1.	The speed control will be adjusted using a button on the controller.
 5.	Mines are detected using the mine detection sensor mounted on the drone.
 6.	When a mine is detected, the sensor sounds off.
-6.1.	If the drone is at a distance where the sensor's sound cannot be heard, the drone operator will still be able to view the locations of the detected mines through our application on their computer.
+    6.1.	If the drone is at a distance where the sensor's sound cannot be heard, the drone operator will still be able to view the locations of the detected mines through our application on their computer.
 7.	When a mine is detected, the locations of the detected mines are sent to the drone operator.
-7.1.	The received locations are displayed on the interface designed for the drone operator.
+    7.1.	The received locations are displayed on the interface designed for the drone operator.
 8.	When all operations are completed and the desired area has been scanned, the pilot must ensure a safe landing for the drone.
 
 
