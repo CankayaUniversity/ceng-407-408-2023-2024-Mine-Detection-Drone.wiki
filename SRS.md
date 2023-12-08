@@ -116,20 +116,20 @@ Figure 2 Kanban Board for ME
 	2.2.2.1. Drone Operator must be an employee of the Turkish Armed Forces.
 	2.2.2.2. The Drone Operator must be able to read and understand the Turkish language as the simulation language is Turkish.
 	2.2.2.3. Drone Operator must be knowledgeable about computer usage.
-        2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
+2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
 
 
 ## General Constraints, Assumptions, and Dependencies
 
-        ###2.3.1. Constraints
+### 2.3.1. Constraints
 •	Compliance with aviation regulations, as outlined by relevant authorities, must be strictly adhered to.
 •	Any legal constraints regarding the use of drones and mine detection technologies must be considered and followed.
-	###2.3.2. Assumptions
+### 2.3.2. Assumptions
 •	It is assumed that pilots have a basic understanding of drone operation and control. The person operating the drone should possess a license and certification to fly the drone.
 •	The system assumes a stable and interference-free operating environment for optimal drone performance.
 •	It is assumed that data provided by mine detection sensors is accurate.
 •	Drone operators are expected to trust the accuracy of mine location information provided by the system.
-	###2.3.3 Dependencies
+### 2.3.3 Dependencies
 •	The system is dependent on the availability and proper functioning of hardware components, including Arduino, ESP8266, mine sensors, and ultrasonic sensors.
 •	The communication between the drone and the user interface is dependent on stable and reliable communication interfaces.
 •	The system depends on accurate and timely data from mine detection sensors for effective mine identification.
@@ -176,7 +176,7 @@ Initial Step-by-Step Description:
 
 1.	The pilot must start the drone.
 2.	The drone takeoff should be initiated by the pilot.
-2.1.	The drone needs to reach at least altitude of 40 cm above the ground.
+2.1.	The drone needs to reach at least an altitude of 40 cm above the ground.
 2.2.	This operation is controlled by distance sensors.
 3.	The drone is navigated within the designated area by the pilot.
 3.1.	The pilot moves the drone such as right, left, up and down using the controller.
