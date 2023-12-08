@@ -226,10 +226,10 @@ Initial Step-By-Step Description:
 
 1.	The drone conducts mine detection by using the mine detection sensor.
 2.	If mines are detected by the sensor during the area scan, the sensor starts beeping.
-    2.1.	Even if the drone is at a distance where the pilot cannot hear the beeping of the mine sensor, the operator will still be able to view information regarding the detected mines through the desktop application.
+    * Even if the drone is at a distance where the pilot cannot hear the beeping of the mine sensor, the operator will still be able to view information regarding the detected mines through the desktop application.
 3.	After mine detection, information regarding the presence of mines is sent to the Arduino used in the drone software.
 4.	Arduino sends data related to the detected mines to the drone operator.
-    4.1.     Location of the detected mine
+    * Location of the detected mine
 
 
 ## Performance Requirement
