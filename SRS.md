@@ -237,12 +237,16 @@ This section outlines the performance criteria that the Mine Detection Drone Pro
 
 Mine Detection Response Time:
 The system should achieve real-time mine detection, providing instantaneous feedback to the drone operator upon the identification of a potential mine.
+
 Data Processing Throughput:
 The system must efficiently process and analyze data from sensors and detection tools to ensure accurate mine detection.
+
 Mine Detection Accuracy:
 The mine detection system must exhibit a high level of accuracy in identifying and locating mines within the designated area.
+
 User Interface Responsiveness [1]: 
 The user interface should respond promptly to drone operator inputs, providing a seamless experience for controlling and monitoring the drone.
+
 Communication with the Control Center:
 The communication link between the drone and the control center must be reliable to ensure continuous monitoring and coordination.
 
@@ -280,22 +284,26 @@ Policy and Regulation Compliance: Build adaptability into the system to accommod
 ### Scalability
 Since only one participant uses the system at a time, there is no scalability requirement.
 ## Safety Requirement
+
 Collision Avoidance [3]: 
 Implement collision avoidance systems to prevent the drone from colliding with obstacles, terrain, or other aircraft during operation.
+
 Safe Landing: 
 Ensuring the drone lands safely by implementing the automatic safe landing feature that is triggered by low battery levels, loss of communication, or other critical issues.
+
 Compliance with Aviation Regulations [5]: 
 Ensure the system complies with aviation regulations and standards, adhering to safety guidelines set by relevant authorities.
+
 Regular Maintenance Checks [6]: 
 Enforce a routine maintenance schedule for the drone, ensuring that all components are in optimal condition and reducing the likelihood of technical failures [7]. 
 These safety requirements are essential for mitigating risks associated with drone operations, safeguarding both the system and those in proximity to its activities.
 
 
-# REFERENCES
-[1] Jesse James Garrett’s The Elements of User Experience: User-Centered Design for the Web and Beyond (2nd Edition)
-[2] Microsoft. Microsoft Health Common User Interface design guidance. 2012
-[3] 6 Drones with Obstacle Avoidance [Comparison Table], DRONESGLOBE, (Online)
-[4] User Interface Design Basics, usability.gov (Online)
-[5] Drone Laws in Turkey, uavcoach.com (Online)
-[6] Expert-Approved Drone Maintenance And Storage Tips, flyver.co (Online)
-[7] Drone Maintenance Checklist, DJI Guides
+# 4. REFERENCES
+* [1] Jesse James Garrett’s The Elements of User Experience: User-Centered Design for the Web and Beyond (2nd Edition)
+* [2] Microsoft. Microsoft Health Common User Interface design guidance. 2012
+* [3] 6 Drones with Obstacle Avoidance [Comparison Table], DRONESGLOBE, (Online)
+* [4] User Interface Design Basics, usability.gov (Online)
+* [5] Drone Laws in Turkey, uavcoach.com (Online)
+* [6] Expert-Approved Drone Maintenance And Storage Tips, flyver.co (Online)
+* [7] Drone Maintenance Checklist, DJI Guides
