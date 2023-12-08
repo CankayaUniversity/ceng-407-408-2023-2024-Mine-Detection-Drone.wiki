@@ -35,12 +35,12 @@
   - [3.5 Safety Requirement](#safety-requirement)
 - ## [4. References](#references)
 
-# Introduction
+# 1. INTRODUCTION
 
 ## Purpose
 This Software Requirements Document (SRS) defines the software requirements of the Mine detection project, focusing on the design and functionality of the drone used for safe mine detection. This project aims to safely detect mines using a drone controlled by the pilot and convey information about the detected mines to the drone operator. The project's purposes include: 
 
-•	Accurately processing and presenting mine detection data to drone operator. 
+•	Accurately processing and presenting mine detection data to drone operators. 
 •	Ensuring control and management of the drone used for mine detection. 
 •	Supporting the operator in controlling the drone safely.
 
