@@ -70,10 +70,10 @@ Seamless | Smoothly continuous or flowing; having no interruptions, gaps, or irr
 Proximity | Nearness in space, time, or relationship; the state of being close to something or someone in distance or time.
 
 ## Definitions, Acronyms, and Abbreviations
-•        SRS : Software Requirements Specification 
-•	 ESP : Electronic Stability Program 
-•	 IEEE : Institute of Engineers and Everyone Else 
-•	 GPS : Global Positioning System
+SRS: Software Requirements Specification 
+ESP: Electronic Stability Program 
+IEEE: Institute of Engineers and Everyone Else 
+GPS: Global Positioning System
 
 ## References
 1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
@@ -108,16 +108,15 @@ Figure 2 Kanban Board for ME
 
 ## User Characteristics
 
-### Participants
-	2.2.1 Pilot
+### 2.2.1 Pilot
 	2.2.1.1. The Pilot must be an employee of the Turkish Armed Forces.
 	2.2.1.2. The Pilot must be able to read and understand the Turkish language as the simulation language is Turkish.
 	2.2.1.3. The pilot must possess knowledge of first-aid and medical intervention techniques.
-2.2.2 Drone Operator
+### 2.2.2 Drone Operator
 	2.2.2.1. Drone Operator must be an employee of the Turkish Armed Forces.
 	2.2.2.2. The Drone Operator must be able to read and understand the Turkish language as the simulation language is Turkish.
 	2.2.2.3. Drone Operator must be knowledgeable about computer usage.
-2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
+        2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
 
 
 ## General Constraints, Assumptions, and Dependencies
