@@ -1,5 +1,5 @@
 # Table of Contents
-- [1.Introduction](#introduction)
+- [## 1.Introduction](#introduction)
   - [Purpose](#purpose)
   - [Scope of Project](#scope-of-project)
   - [Glossary](#glossary)
