@@ -57,23 +57,23 @@ The drone will fly in a controlled manner within a specified distance which is a
 ## Glossary
 Term | Definition
 -- | --
-Data Processing | The collection,   manipulation, analysis, and interpretation of information gathered by sensors   and detection tools installed on the drone, aimed at identifying and   presenting mine detection data accurately.
+Data Processing | The collection,   manipulation, analysis, and interpretation of information gathered by sensors and detection tools installed on the drone, aimed at identifying and presenting mine detection data accurately.
 Real-time Monitoring | Continuous,   live monitoring and observation of the aerial vehicle's status, sensor data,   and mine detection information during its operation.
-Delay | To   postpone or put off an action or event to a later time; to make something   happen at a time later than originally planned or expected.
+Delay | To postpone or put off an action or event to a later time; to make something happen at a time later than originally planned or expected.
 Compatible | Able to exist or perform in harmonious or agreeable combination;   capable of existing or working together without conflict.
-Jeopardizing | Placing something or someone into a situation where   there is a risk of loss, harm, or danger; putting at risk or endangering.
-Rotary-wing | An aircraft capable of lift and   propulsion through horizontally spinning wings, known as rotors; typically   used to refer to helicopters and other rotorcraft that utilize rotating wings   for lift and propulsion.
-Instantaneous | Occurring   or done in an instant; happening or done immediately or instantly without any   noticeable delay.
-Cohesive | Unified, forming a whole; characterized   by or causing cohesion, the act or state of sticking together firmly and   forming a united whole.
-Collision | The action of two or more objects   hitting each other with force; an instance of conflict or opposition between   ideas, interests, or people.
-Seamless | Smoothly continuous or flowing; having   no interruptions, gaps, or irregularities; without seams or obvious   transitions between parts.
-Proximity | Nearness in space, time, or   relationship; the state of being close to something or someone in distance or   time.
+Jeopardizing | Placing something or someone into a situation where there is a risk of loss, harm, or danger; putting at risk or endangering.
+Rotary-wing | An aircraft capable of lift and propulsion through horizontally spinning wings, known as rotors; typically used to refer to helicopters and other rotorcraft that utilize rotating wings for lift and propulsion.
+Instantaneous | Occurring or done in an instant; happening or done immediately or instantly without any noticeable delay.
+Cohesive | Unified, forming a whole; characterized by or causing cohesion, the act or state of sticking together firmly and forming a united whole.
+Collision | The action of two or more objects hitting each other with force; an instance of conflict or opposition between ideas, interests, or people.
+Seamless | Smoothly continuous or flowing; having no interruptions, gaps, or irregularities; without seams or obvious transitions between parts.
+Proximity | Nearness in space, time, or relationship; the state of being close to something or someone in distance or time.
 
 ## Definitions, Acronyms, and Abbreviations
-•        SRS : Software Requirements Specification /n
-•	 ESP : Electronic Stability Program /n
-•	 IEEE : Institute of Engineers and Everyone Else /n
-•	 GPS : Global Positioning System /n
+•        SRS : Software Requirements Specification 
+•	 ESP : Electronic Stability Program 
+•	 IEEE : Institute of Engineers and Everyone Else 
+•	 GPS : Global Positioning System
 
 ## References
 1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
