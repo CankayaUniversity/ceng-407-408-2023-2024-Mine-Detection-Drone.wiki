@@ -1,5 +1,5 @@
 # Table of Contents
-- ## [1. INTRODUCTION](#1.-introduction)
+- [1. INTRODUCTION](#1.-introduction)
   - [1.1 Purpose](#purpose)
   - [1.2 Scope of Project](#scope-of-project)
   - [1.3 Glossary](#glossary)
