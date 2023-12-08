@@ -6,7 +6,7 @@
   - [1.4 Definitions, Acronyms, and Abbreviations](#definitions-acronyms-and-abbreviations)
   - [1.5 References](#references)
   - [1.6 Overview of the Document](#overview-of-the-document)
-- ## [2. OVERALL DESCRIPTION](#overall-description)
+- [2. OVERALL DESCRIPTION](#overall-description)
   - [2.1 Product Perspective](#product-perspective)
     - [2.1.1. Development Methodology](#development-methodology)
   - [2.2 User Characteristics](#user-characteristics)
@@ -16,7 +16,7 @@
     - [2.3.1. Constraints](#constraints)
     - [2.3.2. Assumptions](#assumptions)
     - [2.3.3. Dependencies](#dependencies)
-- ## [3. REQUIREMENTS SPECIFICATION](#requirements-specification)
+- [3. REQUIREMENTS SPECIFICATION](#requirements-specification)
   - [3.1 External Interface Requirements](#external-interface-requirements)
     - [3.1.1. User Interfaces](#user-interfaces)
     - [3.1.2. Hardware Interfaces](#hardware-interfaces)
@@ -33,18 +33,18 @@
     - [3.4.4. Adaptability](#adaptability)
     - [3.4.5. Scalability](#scalability)
   - [3.5 Safety Requirement](#safety-requirement)
-- ## [4. References](#references)
+- [4. References](#references)
 
 # 1. INTRODUCTION
 
-## Purpose
+## 1.1 Purpose
 This Software Requirements Document (SRS) defines the software requirements of the Mine detection project, focusing on the design and functionality of the drone used for safe mine detection. This project aims to safely detect mines using a drone controlled by the pilot and convey information about the detected mines to the drone operator. The project's purposes include: 
 
 •	Accurately processing and presenting mine detection data to drone operators. 
 •	Ensuring control and management of the drone used for mine detection. 
 •	Supporting the operator in controlling the drone safely.
 
-## Scope of Project
+## 1.2 Scope of Project
 In military operations, mines have been used for various purposes such as slowing down operations, causing material damage to enemy forces, and inflicting casualties. However, due to the lack of a mine detector that provides definite results and the slow and hazardous nature of ground-based scans, the significance of using drones for mine detection has emerged. This study aims to design a modular mine detector compatible with rotary-wing unmanned drones.
 
 Mine detection drone operations will facilitate operations in areas inaccessible to ground forces or where land transportation is difficult, thereby enhancing reliability. This method differs from mine detectors integrated into unmanned ground vehicles; whereas ground vehicles carry the risk of setting off mines, drones conducting scans can avoid this risk, thereby enhancing the secrecy and safety of operations.
@@ -54,7 +54,7 @@ In this study, mechanical, software, and computer engineers will collaborate to 
 The drone will fly in a controlled manner within a specified distance which is at least 40 centimeters above the ground, maintaining the necessary proximity for mine detection without compromising the vehicle's safety. Since the pilot cannot ascertain ground contact while operating the vehicle, sensor software is planned for this control. The drone will communicate the detected mine locations to the drone operator with the assistance of the mine detector, utilizing software for this communication.
 
 
-## Glossary
+## 1.3 Glossary
 Term | Definition
 -- | --
 Data Processing | The collection,   manipulation, analysis, and interpretation of information gathered by sensors and detection tools installed on the drone, aimed at identifying and presenting mine detection data accurately.
@@ -69,21 +69,21 @@ Collision | The action of two or more objects hitting each other with force; an 
 Seamless | Smoothly continuous or flowing; having no interruptions, gaps, or irregularities; without seams or obvious transitions between parts.
 Proximity | Nearness in space, time, or relationship; the state of being close to something or someone in distance or time.
 
-## Definitions, Acronyms, and Abbreviations
+## 1.4 Definitions, Acronyms, and Abbreviations
 SRS: Software Requirements Specification 
 ESP: Electronic Stability Program 
 IEEE: Institute of Engineers and Everyone Else 
 GPS: Global Positioning System
 
-## References
+## 1.5 References
 1.	"IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1998 , vol., no., pp.1-26, 10 Feb. 1998, doi: 10.1109/IEEESTD.1998.119205.
 2.	Perforce “ How to Write a Software Requirements Specification (SRS Document) “ ,December 16 2021.
 
-## Overview of the Document
+## 1.6 Overview of the Document
 This document is organized into several sections detailing the software requirements for the Mine Detection Drone Project. It includes the project's scope, objectives, functional and non-functional requirements, constraints, and system architecture, among others. Each section provides essential information crucial to the development and successful implementation of the software for the aerial vehicle. 
 # Overall Description
 
-## Product Perspective
+## 2.1 Product Perspective
 Our project of a mine detection aerial vehicle is developed to ensure human safety and detect mines. Initially, the aim is to plan the necessary calculations for the flight capability of the aerial vehicle and software processes ensuring its maneuverability. Subsequently, the intention is to remotely lift the aerial vehicle from a secure area and transport it to the designated zone to commence the mine scanning process. For these procedures, the user interface design will be executed using appropriate interface design software.
 
 While flying over the designated area, the aerial vehicle will maintain a specific distance which is at least 40 centimeters above the ground, close enough to detect mines yet ensuring safety without causing harm to the drone. As the pilot might not be able to gauge the proximity between the drone and the ground, we plan to utilize sensor software to oversee this process. The aerial vehicle will communicate with the mine detector via software to relay the positions of detected mines to the drone operator.
@@ -93,7 +93,7 @@ Throughout history, mines have been employed in wars for various purposes like s
 The objectives of this project encompass the stable flight capability of the rotary-wing aerial vehicle, its resilience against adverse weather conditions, the harmonious functioning of the mine detector with the aerial vehicle, processing acquired data for transfer to a GPS module, and initiating mapping operations. The mine detection application via the aerial vehicle will record the positions of detected mines within the designated area and transmit this information to the control center, enabling communication with relevant units.
 
 
-### Development Methodology
+### 2.1.1. Development Methodology
 We prefer Kanban, a Scrum-like methodology, to manage our project efficiently and effectively. Kanban allows visual tracking of tasks and arranging them on a board using a drag-and-drop method. 
   
 During our regular meetings held every week, we discuss the project's progress, pending tasks, the status of work, and their priorities. Using task cards on the Kanban board, we track every stage of the project step by step and easily identify completed tasks. This facilitates task monitoring, priority setting, and task allocation among team members. 
@@ -106,7 +106,7 @@ Figure 1 Kanban Board for CENG and SENG
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e)
 Figure 2 Kanban Board for ME
 
-## User Characteristics
+## 2.2 User Characteristics
 
 ### 2.2.1 Pilot
 	2.2.1.1. The Pilot must be an employee of the Turkish Armed Forces.
@@ -119,7 +119,7 @@ Figure 2 Kanban Board for ME
 2.2.2.4. Drone Operator must possess knowledge of first-aid and medical intervention techniques.
 
 
-## General Constraints, Assumptions, and Dependencies
+## 2.3 General Constraints, Assumptions, and Dependencies
 
 ### 2.3.1. Constraints
 •	Compliance with aviation regulations, as outlined by relevant authorities, must be strictly adhered to.
