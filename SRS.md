@@ -100,10 +100,12 @@ During our regular meetings held every week, we discuss the project's progress, 
 
 The flexibility of the Kanban methodology enables each team member to easily see their tasks and progress, thereby contributing to the overall advancement of the project. The Kanban board we review during our weekly meetings provides a clear overview of the status of tasks and the general direction of the project. This methodology aims to enhance intra-team communication while ensuring that the project progresses on time and as planned.
 
-
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b63af9d0-75c3-457c-9c55-4495bda828f2)
-
-Figure 1 Kanban Board for CENG and SENG
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b63af9d0-75c3-457c-9c55-4495bda828f2" height="256">
+</p>
+<p align="center">
+  <b>Figure 1 :</b> Kanban Board for CENG and SENG
+</p>
 
 
 
