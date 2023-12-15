@@ -109,7 +109,7 @@ The flexibility of the Kanban methodology enables each team member to easily see
 
 
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e" height="256">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e" height="400">
 </p>
 <p align="center">
   <b>Figure 2 :</b> Kanban Board for ME
