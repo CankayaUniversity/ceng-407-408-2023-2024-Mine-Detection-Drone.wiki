@@ -107,13 +107,15 @@ The flexibility of the Kanban methodology enables each team member to easily see
   <b>Figure 1 :</b> Kanban Board for CENG and SENG
 </p>
 
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e" height="256">
+</p>
+<p align="center">
+  <b>Figure 2 :</b> Kanban Board for ME
+</p>
 
 
 
-
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e)
-
-Figure 2 Kanban Board for ME 
 
 ## 2.2 User Characteristics
 
@@ -182,9 +184,13 @@ Use Case:
 
 Diagram: 
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/641bdefa-5ce8-442f-8fb2-0afe37581daf)
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/641bdefa-5ce8-442f-8fb2-0afe37581daf" height="256">
+</p>
+<p align="center">
+  <b>Figure 3 :</b> Controlling and Flying the Drone Use Case
+</p>
 
-Figure 3 Controlling and Flying the Drone Use Case
 
 
 Brief Description:
@@ -224,9 +230,14 @@ Use Case:
 
 Diagram:
 
-![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/a872e01a-ef7a-4aa3-8535-d1d2de0eebbc)
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/a872e01a-ef7a-4aa3-8535-d1d2de0eebbc" height="256">
+</p>
+<p align="center">
+  <b>Figure 4 :</b> Mine Sensor System Use Case
+</p>
 
-Figure 4 Mine Sensor System Use Case
+
 
 Brief Description:
 
