@@ -122,7 +122,7 @@ The flexibility of the Kanban methodology enables each team member to easily see
   <b>Figure 3 </b> Work Plan
 </p>
 
-##2.1.1 Class Diagram
+### 2.1.1 Class Diagram
 
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/5966f086-6833-478a-8ee2-f694759d9225">
@@ -131,7 +131,7 @@ The flexibility of the Kanban methodology enables each team member to easily see
   <b>Figure 4 </b> Class Diagram of Mine Detection Drone Project
 </p>
 
-##Class Diagram Explanation
+### Class Diagram Explanation
 
 **1. Sensor (abstract):**
 Purpose: Represents a generic sensor with common properties and methods.
