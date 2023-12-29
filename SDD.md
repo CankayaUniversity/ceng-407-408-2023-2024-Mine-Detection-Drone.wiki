@@ -135,8 +135,7 @@ The flexibility of the Kanban methodology enables each team member to easily see
 
 **1. Sensor (abstract)**
 
-Purpose: <br>
-Represents a generic sensor with common properties and methods.
+Purpose: Represents a generic sensor with common properties and methods.
 
 Properties: <br>
 - type: Describes the type of sensor.
@@ -144,9 +143,10 @@ Properties: <br>
 Methods: <br>
 - activate(): Activates the sensor. <br>
 - deactivate(): Deactivate the sensor. <br>
-- getReading(): Retrieves sensor readings.
+- getReading(): Retrieves sensor readings. 
 
-**2. MineSensor (implements Sensor)**
+
+<br> **2. MineSensor (implements Sensor)**
 
 Purpose: Specialized sensor for mine detection using a MetalSensor and DistanceSensor.
 
@@ -156,21 +156,21 @@ Properties: <br>
 Methods: <br>
 - detectMine(): Detects the presence of a mine.
 
-**3. MetalSensor**
+<br> **3. MetalSensor**
 
 Purpose: Specific sensor for detecting metal objects.
 
 Methods:<br>
 - detectMetal(): Detects the presence of metal.
 
-**4. DistanceSensor (implements Sensor)**
+<br> **4. DistanceSensor (implements Sensor)**
 
 Purpose: Specific sensor for measuring altitude.
 
 Methods<br>
 - getAltitude(): Retrieves the altitude.
 
-**5. Coordinate**
+<br> **5. Coordinate**
 
 Purpose: Represents a point in three-dimensional space using coordinates.
 
@@ -188,7 +188,7 @@ Methods: <br>
 - getZ(): Retrieves the z-coordinate. <br>
 - setZ(Z: float): Sets a new z-coordinate.
 
-**6. DroneOperator**
+<br> **6. DroneOperator**
 
 Purpose: Represents a user in the system.
 
@@ -202,7 +202,7 @@ Methods: <br>
 - setUsername(username: string): Sets a new username. <br>
 - setPassword(password: string): Sets a new password.
 
-**7. DesktopApp**
+<br> **7. DesktopApp**
 
 Purpose: Represents the desktop application for interacting with the drone.
 
@@ -211,7 +211,7 @@ Methods: <br>
 - isConnected(): Checks if the app is connected. <br>
 - receiveData(): Receives data from drone.
 
-**8. Drone**
+<br> **8. Drone**
 
 Purpose: Represents the drone in the system.
 
@@ -230,14 +230,14 @@ Methods: <br>
 - stop(): Stops the drone. <br>
 - startSensors(): Activates sensors. 
 
-**9. ArduinoController**
+<br> **9. ArduinoController**
 
 Purpose: Represents the controller for drone.
 
 Methods: <br>
 - controlDrone(): Controls the drone operations.
 
-**Relationships**
+<br> **Relationships**
 
 There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines). <br>
 A Drone can has to have between 1 and 6 DistanceSensors. <br>
