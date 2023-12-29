@@ -133,91 +133,122 @@ The flexibility of the Kanban methodology enables each team member to easily see
 
 ### Class Diagram Explanation
 
-**1. Sensor (abstract):**
-Purpose: Represents a generic sensor with common properties and methods.
-Properties:
-Type: Describes the type of sensor.
-Methods:
-activate(): Activates the sensor.
-deactivate(): Deactivates the sensor.
+**1. Sensor (abstract)**
+
+Purpose <br>
+Represents a generic sensor with common properties and methods.
+
+Properties <br>
+type: Describes the type of sensor.
+
+Methods <br>
+activate(): Activates the sensor. <br>
+deactivate(): Deactivate the sensor. <br>
 getReading(): Retrieves sensor readings.
 
-**2. MineSensor (implements Sensor):**
-Purpose: Specialized sensor for mine detection using a MetalSensor and DistanceSensor.
-Properties:
+**2. MineSensor (implements Sensor)**
+
+Purpose <br>
+Specialized sensor for mine detection using a MetalSensor and DistanceSensor.
+
+Properties <br>
 metalSensor: Instance of MetalSensor.
-Methods:
+
+Methods <br>
 detectMine(): Detects the presence of a mine.
 
-**3. MetalSensor:**
-Purpose: Specific sensor for detecting metal objects.
-Methods:
+**3. MetalSensor**
+
+Purpose<br>
+Specific sensor for detecting metal objects.
+Methods<br>
 detectMetal(): Detects the presence of metal.
 
-**4. DistanceSensor (implements Sensor):**
-Purpose: Specific sensor for measuring altitude.
-Methods:
+**4. DistanceSensor (implements Sensor)**
+
+Purpose <br>
+Specific sensor for measuring altitude.
+
+Methods<br>
 getAltitude(): Retrieves the altitude.
 
-**5. Coordinate:**
-Purpose: Represents a point in three-dimensional space using coordinates.
-Properties:
-origin: Three-dimensional array of floats representing the origin.
-x, y, z: Float values representing the coordinates along each axis.
-Methods:
-getOrigin(): Retrieves the origin coordinates.
-setOrigin(origin: float[][][]): Sets a new origin.
-getX(): Retrieves the x-coordinate.
-setX(X: float): Sets a new x-coordinate.
-getY(): Retrieves the y-coordinate.
-setY(Y: float): Sets a new y-coordinate.
-getZ(): Retrieves the z-coordinate.
+**5. Coordinate**
+
+Purpose<br>
+Represents a point in three-dimensional space using coordinates.
+
+Properties<br>
+origin: Three-dimensional array of floats representing the origin. <br>
+x, y, z: Float values representing the coordinates along each axis. 
+
+Methods <br>
+getOrigin(): Retrieves the origin coordinates. <br>
+setOrigin(origin: float[][][]): Sets a new origin. <br>
+getX(): Retrieves the x-coordinate. <br>
+setX(X: float): Sets a new x-coordinate. <br>
+getY(): Retrieves the y-coordinate. <br> 
+setY(Y: float): Sets a new y-coordinate. <br>
+getZ(): Retrieves the z-coordinate. <br>
 setZ(Z: float): Sets a new z-coordinate.
 
-**6. DroneOperator:**
-Purpose: Represents a user in the system.
-Properties:
-username: DroneOperator's username.
-password: DroneOperator's password (securely hashed or encrypted).
-Methods:
-getUsername(): Retrieves the username.
-getPassword(): Retrieves the password.
-setUsername(username: string): Sets a new username.
+**6. DroneOperator**
+
+Purpose <br>
+Represents a user in the system.
+
+Properties <br>
+username: DroneOperator's username. <br> 
+password: DroneOperator's password (securely hashed or encrypted). 
+
+Methods<br>
+getUsername(): Retrieves the username. <br>
+getPassword(): Retrieves the password. <br>
+setUsername(username: string): Sets a new username. <br>
 setPassword(password: string): Sets a new password.
 
-**7. DesktopApp:**
-Purpose: Represents the desktop application for interacting with the drone.
-Methods:
-login(): Authenticates a user.
-isConnected(): Checks if the app is connected.
+**7. DesktopApp**
+
+Purpose <br>
+Represents the desktop application for interacting with the drone.
+
+Methods <br>
+login(): Authenticates a user. <br>
+isConnected(): Checks if the app is connected. <br>
 receiveData(): Receives data from drone.
 
-**8. Drone:**
-Purpose: Represents the drone in the system.
-Properties:
-location: Instance of Coordinate representing the current location.
-distanceSensor: Instance of DistanceSensor.
-mineSensor: Instance of MineSensor for mine detection.
-controller: Instance of ArduinoController for controlling drone.
-mines: Instances of mine coordinates.
-Methods:
-getLocation(): Retrieves the current location.
-getMineDetector(): Retrieves the MineSensor.
-setLocation(location: Coordinate): Sets a new location.
-start(): Starts the drone.
-stop(): Stops the drone.
-startSensors(): Activates sensors.
+**8. Drone**
 
-**9. ArduinoController:**
-Purpose: Represents the controller for drone.
-Methods:
+Purpose <br>
+Represents the drone in the system.
+
+Properties <br>
+location: Instance of Coordinate representing the current location. <br>
+distanceSensor: Instance of DistanceSensor. <br>
+mineSensor: Instance of MineSensor for mine detection. <br>
+controller: Instance of ArduinoController for controlling drone. <br>
+mines: Instances of mine coordinates.
+
+Methods <br>
+getLocation(): Retrieves the current location. <br>
+getMineDetector(): Retrieves the MineSensor. <br>
+setLocation(location: Coordinate): Sets a new location. <br>
+start(): Starts the drone. <br>
+stop(): Stops the drone. <br>
+startSensors(): Activates sensors. 
+
+**9. ArduinoController**
+
+Purpose <br>
+Represents the controller for drone.
+
+Methods<br>
 controlDrone(): Controls the drone operations.
 
-**Relationships:**
+**Relationships**
 
-<b>There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines).</b>
-<b>A Drone can has to have between 1 and 6 DistanceSensors.</b>
-There is only 1 DesktopApp, which can have more than 1 DroneOperators.
+There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines). <br>
+A Drone can has to have between 1 and 6 DistanceSensors. <br>
+There is only 1 DesktopApp, which can have more than 1 DroneOperators. <br>
 A MineSensor has to have only 1 MetalSensor.
 
 ### 2.1.2 Sequence Diagram
