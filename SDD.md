@@ -100,27 +100,28 @@ UML DIAGRAM | It is a modelling language which is used in Software Engineering.
 <p>&nbsp;&nbsp;&nbsp; During our regular meetings held every week, we discuss the project's progress, pending tasks, the status of work, and their priorities. Using task cards on the Kanban board, we track every stage of the project step by step and easily identify completed tasks. This facilitates task monitoring, priority setting, and task allocation among team members. </p>
 
 <p>&nbsp;&nbsp;&nbsp; The flexibility of the Kanban methodology enables each team member to easily see their tasks and progress, thereby contributing to the overall advancement of the project. The Kanban board we review during our weekly meetings provides a clear overview of the status of tasks and the general direction of the project. This methodology aims to enhance intra-team communication while ensuring that the project progresses on time and as planned. </p>
-
+<br> <br>
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b63af9d0-75c3-457c-9c55-4495bda828f2" height="400">
 </p>
 <p align="center">
   <b>Figure 1 </b> Kanban Board for CENG and SENG
 </p>
-
+<br> <br>
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e" height="400">
 </p>
 <p align="center">
   <b>Figure 2 </b> Kanban Board for ME
 </p>
-
+<br> <br>
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4243797c-2d28-40bf-a2f2-8b24d0a5de9d">
 </p>
 <p align="center">
   <b>Figure 3 </b> Work Plan
 </p>
+<br> <br> 
 
 ### 2.1.1 Class Diagram
 
@@ -130,6 +131,7 @@ UML DIAGRAM | It is a modelling language which is used in Software Engineering.
 <p align="center">
   <b>Figure 4 </b> Class Diagram of Mine Detection Drone Project
 </p>
+<br> <br>
 
 ### Class Diagram Explanation
 
@@ -252,7 +254,7 @@ A MineSensor has to have only 1 MetalSensor.
 <p align="center">
   <b>Figure 5 </b> Sequence Diagram of Mine Detection Drone Project
 </p>
-
+<br> <br>
 <p>&nbsp;&nbsp;&nbsp; The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it. </p>
 
 ### 2.1.3 Activity Diagram
@@ -263,7 +265,7 @@ A MineSensor has to have only 1 MetalSensor.
 <p align="center">
   <b>Figure 6 </b> Activity Diagram of Mine Detection Drone Project
 </p>
-
+<br> <br>
 <p>&nbsp;&nbsp;&nbsp; Figure 6 shows the activity diagram of the mine detection drone. The pilot operates the drone. It takes off. It then moves the drone to the desired mined area. The drone collects data via sensors while moving. The data is processed and analyzed. If a mine is detected, the sensor starts to beep and information about the location of the mine is sent. If no mine is detected, data continues to be collected. If the entire desired area is searched, the drone is moved to the safe area. If not, it continues collecting data until all of the designated area has been checked. Drone landing is performed and the drone is turned off. </p>
 
 ## 2.2	Architecture Design of Simulation
@@ -311,14 +313,14 @@ A MineSensor has to have only 1 MetalSensor.
 **Post Conditions:** None
 
 **Priority:** High
-
+<br> <br>
 <p align="center">
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/9640c9dc-e192-48bd-9412-5fc5502c78ca">
 </p>
 <p align="center">
   <b>Figure 7 </b> Project Components of Mine Detection Drone
 </p>
-
+<br> <br>
 # 3. USE CASE REALIZATIONS
 
 ## 3.1 Drone Control Interface
