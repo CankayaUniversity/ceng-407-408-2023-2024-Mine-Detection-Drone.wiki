@@ -230,6 +230,17 @@ A MineSensor has to have only 1 MetalSensor.
 
 The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it. 
 
+### 2.1.3 Activity Diagram
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b6930fb2-7c31-4881-ad39-684b8905f64e">
+</p>
+<p align="center">
+  <b>Figure 6 </b> Activity Diagram of Mine Detection Drone Project
+</p>
+
+Figure 6 shows the activity diagram of the mine detection drone. The pilot operates the drone. It takes off. It then moves the drone to the desired mined area. The drone collects data via sensors while moving. The data is processed and analyzed. If a mine is detected, the sensor starts to beep and information about the location of the mine is sent. If no mine is detected, data continues to be collected. If the entire desired area is searched, the drone is moved to the safe area. If not, it continues collecting data until all of the designated area has been checked. Drone landing is performed and the drone is turned off.
+
 ## 2.2	Architecture Design of Simulation
 
 ### 2.2.1  Drone Movement
@@ -249,3 +260,95 @@ The pilot will start and take off the drone. It will be moved towards the target
 6.	After completing the scan in the area, the pilot brings the drone back to the safe zone.
 7.	The pilot safely lands the drone on the surface.
 8.	The operation of the drone is turned off after landing.
+
+**Exception:** The connection with the drone can be lost. The pilot may lose control.
+
+**Post Conditions:** None
+
+**Priority:** High
+
+### 2.2.2 Information About Detected Mine
+
+**Summary:** The drone operator accesses information related to detected mines by logging into our application with a username and password.
+
+**Actor:** Drone Operator
+
+**Precondition:** The drone operator logs into the application and views information regarding detected mines.
+
+**Basic Sequence:**
+1.	The drone operator opens the desktop application.
+2.	The drone operator logs into the application with a username and password.
+3.	S/he can provide real-time access to the locations of detected mines.
+4.	When the area scan is completed, the drone operator exits the application to end the session.
+
+**Exception:** None
+
+**Post Conditions:** None
+
+**Priority:** High
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/9640c9dc-e192-48bd-9412-5fc5502c78ca">
+</p>
+<p align="center">
+  <b>Figure 7 </b> ???????????????????????????*
+</p>
+
+# 3. USE CASE REALIZATIONS
+
+## 3.1 Drone Control Interface
+
+This interface is responsible for the interaction between the pilot and the drone. It includes features such as drone start-up, take-off, navigation, and landing. The pilot controls these actions via a remote controller. The interface also provides real-time feedback about the drone’s status and the progress of the mine scanning operation.
+
+## 3.2 Mine Detection System
+
+This system manages the detection of mines in the designated area. It includes the metal sensor integrated into the drone and the algorithm that processes the sensor data to identify mines. The system also includes safety features, such as proximity sensors, to prevent the drone from flying too low and potentially crashing.
+
+## 3.3 Data Communication and Visualization
+
+This subsystem is responsible for transmitting the data from the drone to the operator and visualizing it in a user-friendly manner. It includes the desktop application that the operator uses to log in and view the locations of detected mines. The application provides real-time access to this information and allows the operator to manage the drone’s operation.
+
+## 3.4 Drone Navigation System
+
+This system is responsible for guiding the drone to the designated mine area and back to the safe zone. It includes the GPS system onboard the drone and the algorithm that uses the GPS data to navigate the drone. The system ensures that the drone maintains a minimum flight height of 40-50 cm above the ground during the mine scanning operation.
+
+## 3.5 Safety and Error Handling
+
+This subsystem manages potential errors and safety concerns during the drone’s operation. It includes features to handle exceptions, such as loss of connection with the drone. The system ensures that even if the pilot makes an error, the drone is prevented from crashing.
+
+# 4. ENVIRONMENT 
+
+## 4.1 Simulation Environment
+
+For the Mine Detection Drone project, our simulation environment[2]  relies on the integration of Ardupilot[1], a versatile open-source autopilot platform. Ardupilot allows us to emulate and test various aspects of drone behavior and interaction with the surrounding environment. Unlike a traditional 3D modeling approach, we utilize Ardupilot's capabilities for realistic simulations, ensuring a more accurate representation of drone functionalities[4].
+
+### 4.1.1 Ardupilot Integration
+
+Our simulation leverages Ardupilot to simulate drone movements, GPS-based navigation, and sensor interactions. Ardupilot provides a flexible framework for emulating real-world scenarios, enabling us to validate and refine the drone's performance in a controlled virtual environment.
+
+### 4.1.2 Drone Behavior Modeling
+
+In the simulation, the drone's behavior is modeled based on Ardupilot's parameters and mission planning features. This includes defining waypoints for the drone to follow, setting the altitude for mine scanning, and implementing safety protocols to prevent the drone from flying below the designated height.
+
+### 4.1.3 Sensor Simulation
+
+To replicate the mine detection process, we simulate the integration of metal detection sensors using Ardupilot's sensor modeling capabilities. This involves emulating the sensor's response to different ground conditions and mimicking the detection algorithm's processing of sensor data.
+
+## 4.2 Mine Detection Scenarios
+
+Our simulation environment comprises two primary scenarios[3][5]:
+
+        ## 4.2.1 Training Scenario
+In this scenario, participants engage in a training environment where the drone is equipped with virtual metal detection sensors. The terrain includes simulated representations of potential mine locations. Participants are tasked with guiding the drone to scan the area, identify mines, and practice the operational aspects of the mine detection system.
+
+        ## 4.2.2 Battlefield Scenario
+The battlefield scenario replicates a real-world mine detection mission. Participants deploy the drone to a designated minefield area using Ardupilot's GPS navigation. The simulation includes virtual representations of mines, and the drone must effectively detect and relay their locations. The scenario incorporates safety features, such as maintaining a minimum flight height, to ensure realistic and secure mine detection operations.
+
+# 5. REFERENCES
+
+[1] ArduPilot: “ArduPilot: Open Source Autopilot” from ArduPilot official website.
+[2] Simulation Environment: “A Survey of Simulation in UAV Research” from Journal of Intelligent & Robotic Systems.
+[3] Information About Detected Mine: “Landmine detection using drone technology” from International Journal of Advanced Research in Computer Engineering & Technology (IJARCET).
+[4] ArduPilot Integration: “ArduPilot Integration with ROS/Gazebo” from ArduPilot Discussion Forum.
+[5] Mine Detection Scenarios: “Humanitarian Demining: Reality and the Challenge of Technology – The State of the Arts” from International Journal of Advanced Robotic Systems.
+[6] Use Case Realizations: “Use Case Realizations” from IBM Knowledge Center.
