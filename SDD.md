@@ -336,19 +336,21 @@ To replicate the mine detection process, we simulate the integration of metal de
 
 ## 4.2 Mine Detection Scenarios
 
-Our simulation environment comprises two primary scenarios[3][5]:
+Our simulation environment comprises two primary scenarios whose names are Training and Battlefield Scenarios[3][5].
 
-        ## 4.2.1 Training Scenario
+### 4.2.1 Training Scenario
+
 In this scenario, participants engage in a training environment where the drone is equipped with virtual metal detection sensors. The terrain includes simulated representations of potential mine locations. Participants are tasked with guiding the drone to scan the area, identify mines, and practice the operational aspects of the mine detection system.
 
-        ## 4.2.2 Battlefield Scenario
+### 4.2.2 Battlefield Scenario
+
 The battlefield scenario replicates a real-world mine detection mission. Participants deploy the drone to a designated minefield area using Ardupilot's GPS navigation. The simulation includes virtual representations of mines, and the drone must effectively detect and relay their locations. The scenario incorporates safety features, such as maintaining a minimum flight height, to ensure realistic and secure mine detection operations.
 
 # 5. REFERENCES
 
-[1] ArduPilot: “ArduPilot: Open Source Autopilot” from ArduPilot official website.
-[2] Simulation Environment: “A Survey of Simulation in UAV Research” from Journal of Intelligent & Robotic Systems.
-[3] Information About Detected Mine: “Landmine detection using drone technology” from International Journal of Advanced Research in Computer Engineering & Technology (IJARCET).
-[4] ArduPilot Integration: “ArduPilot Integration with ROS/Gazebo” from ArduPilot Discussion Forum.
-[5] Mine Detection Scenarios: “Humanitarian Demining: Reality and the Challenge of Technology – The State of the Arts” from International Journal of Advanced Robotic Systems.
-[6] Use Case Realizations: “Use Case Realizations” from IBM Knowledge Center.
+* [1] ArduPilot: “ArduPilot: Open Source Autopilot” from ArduPilot official website.
+* [2] Simulation Environment: “A Survey of Simulation in UAV Research” from Journal of Intelligent & Robotic Systems.
+* [3] Information About Detected Mine: “Landmine detection using drone technology” from International Journal of Advanced Research in Computer Engineering & Technology (IJARCET).
+* [4] ArduPilot Integration: “ArduPilot Integration with ROS/Gazebo” from ArduPilot Discussion Forum.
+* [5] Mine Detection Scenarios: “Humanitarian Demining: Reality and the Challenge of Technology – The State of the Arts” from International Journal of Advanced Robotic Systems.
+* [6] Use Case Realizations: “Use Case Realizations” from IBM Knowledge Center.
