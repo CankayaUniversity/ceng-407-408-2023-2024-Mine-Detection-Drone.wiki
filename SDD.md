@@ -228,4 +228,24 @@ A MineSensor has to have only 1 MetalSensor.
   <b>Figure 5 </b> Sequence Diagram of Mine Detection Drone Project
 </p>
 
-``The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it. 
+The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it. 
+
+## 2.2	Architecture Design of Simulation
+
+### 2.2.1  Drone Movement
+
+**Summary:** The drone sent to the designated mine area is controlled by the pilot via remote control throughout the mine scanning period. During this process, the pilot is responsible for the takeoff, navigation, and landing actions.
+
+**Actor:** Pilot
+
+**Precondition:** Pilot must move the drone into the designated mine area.
+
+**Basic Sequence:**
+1.	Pilot must start the drone.
+2.	Pilot must take off the drone from the safe area by using controller.
+3.	The pilot moves the drone from a safe zone towards the designated mine area.
+4.	The pilot scans in the designated mine area for approximately 12-15 minutes.
+5.	Throughout the scan, the drone flies at a minimum altitude of 40cm above the ground.
+6.	After completing the scan in the area, the pilot brings the drone back to the safe zone.
+7.	The pilot safely lands the drone on the surface.
+8.	The operation of the drone is turned off after landing.
