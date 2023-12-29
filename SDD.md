@@ -116,9 +116,10 @@ The flexibility of the Kanban methodology enables each team member to easily see
 </p>
 
 <p align="center">
-<![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/0c052234-e52b-4116-bfd7-2bcb0c8ec53f)">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4243797c-2d28-40bf-a2f2-8b24d0a5de9d">
 </p>
 <p align="center">
   <b>Figure 3 </b> Work Plan
 </p>
+
 
