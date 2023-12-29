@@ -218,3 +218,14 @@ There is only 1 Drone, which has at least 1 (its own) coordinates and n more (th
 A Drone can has to have between 1 and 6 DistanceSensors.
 There is only 1 DesktopApp, which can have more than 1 DroneOperators.
 A MineSensor has to have only 1 MetalSensor.
+
+### 2.1.2 Sequence Diagram
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b6930fb2-7c31-4881-ad39-684b8905f64e">
+</p>
+<p align="center">
+  <b>Figure 5 </b> Sequence Diagram of Mine Detection Drone Project
+</p>
+
+``The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it. 
