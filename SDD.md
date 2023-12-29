@@ -167,7 +167,7 @@ Methods:<br>
 
 Purpose: Specific sensor for measuring altitude.
 
-Methods<br>
+Methods: <br>
 - getAltitude(): Retrieves the altitude.
 
 <br> **5. Coordinate**
@@ -316,7 +316,7 @@ Figure 6 shows the activity diagram of the mine detection drone. The pilot opera
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/9640c9dc-e192-48bd-9412-5fc5502c78ca">
 </p>
 <p align="center">
-  <b>Figure 7 </b> ???????????????????????????*
+  <b>Figure 7 </b> Project Components of Mine Detection Drone
 </p>
 
 # 3. USE CASE REALIZATIONS
