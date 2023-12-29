@@ -7,12 +7,12 @@
   - [1.5 Motivation](#motivation)
 - [2. ARCHITECTURE DESIGN](#architecture-design)
   - [2.1 Design Approach](#design-approach)
-    - [2.1.1. Class Diagram](#class-diagram)
-    - [2.1.2. Sequence Diagram](#sequence-diagram)
+    - [2.1.1 Class Diagram](#class-diagram)
+    - [2.1.2 Sequence Diagram](#sequence-diagram)
+    - [2.1.3 Activity Diagram](#activity-diagram)
   - [2.2 Architecture Design of Simulation](#architecture-design-of-simulation)
-    - [2.2.1. Drone Movement](#drone-movement)
-    - [2.2.2. Information About Detected Mine](#information-about-detected-mine)
-  - [2.3 Activity Diagram](#activity-diagram)
+    - [2.2.1 Drone Movement](#drone-movement)
+    - [2.2.2 Information About Detected Mine](#information-about-detected-mine)
 - [3. USE CASE REALIZATIONS](#use-case-realizations)
   - [3.1 Drone Control Interface](#drone-control-interface)
   - [3.2 Mine Detection System](#mine-detection-system)
@@ -21,12 +21,12 @@
   - [3.5 Safety and Error Handling](#safety-and-error-handling)
 - [4. ENVIRONMENT](#environment)
   - [4.1 Modelling Environment](#modelling-environment)
-    - [4.1.1. Ardupilot Integration](#ardupilot-integration)
-    - [4.1.2. Drone Behavior Modeling](#drone-behavior-modeling)
-    - [4.1.3. Sensor Simulation](#sensor-simulation)
+    - [4.1.1 Ardupilot Integration](#ardupilot-integration)
+    - [4.1.2 Drone Behavior Modeling](#drone-behavior-modeling)
+    - [4.1.3 Sensor Simulation](#sensor-simulation)
   - [4.2 Mine Detection Scenarios](#mine-detection-scenarios)
-    - [4.1.1. Training Scenarios](#training-scenarios)
-    - [4.2.2. Battlefield Scenario](#battlefield-scenario)
+    - [4.1.1 Training Scenarios](#training-scenarios)
+    - [4.2.2 Battlefield Scenario](#battlefield-scenario)
 - [5. REFERENCES](#references)
 
 # 1. INTRODUCTION
@@ -122,4 +122,99 @@ The flexibility of the Kanban methodology enables each team member to easily see
   <b>Figure 3 </b> Work Plan
 </p>
 
+###2.1.1 Class Diagram
 
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/5966f086-6833-478a-8ee2-f694759d9225">
+</p>
+<p align="center">
+  <b>Figure 4 </b> Class Diagram of Mine Detection Drone Project
+</p>
+
+###Class Diagram Explanation
+
+**1. Sensor (abstract):**
+Purpose: Represents a generic sensor with common properties and methods.
+Properties:
+Type: Describes the type of sensor.
+Methods:
+activate(): Activates the sensor.
+deactivate(): Deactivates the sensor.
+getReading(): Retrieves sensor readings.
+
+**2. MineSensor (implements Sensor):**
+Purpose: Specialized sensor for mine detection using a MetalSensor and DistanceSensor.
+Properties:
+metalSensor: Instance of MetalSensor.
+Methods:
+detectMine(): Detects the presence of a mine.
+
+**3. MetalSensor:**
+Purpose: Specific sensor for detecting metal objects.
+Methods:
+detectMetal(): Detects the presence of metal.
+
+**4. DistanceSensor (implements Sensor):**
+Purpose: Specific sensor for measuring altitude.
+Methods:
+getAltitude(): Retrieves the altitude.
+
+**5. Coordinate:**
+Purpose: Represents a point in three-dimensional space using coordinates.
+Properties:
+origin: Three-dimensional array of floats representing the origin.
+x, y, z: Float values representing the coordinates along each axis.
+Methods:
+getOrigin(): Retrieves the origin coordinates.
+setOrigin(origin: float[][][]): Sets a new origin.
+getX(): Retrieves the x-coordinate.
+setX(X: float): Sets a new x-coordinate.
+getY(): Retrieves the y-coordinate.
+setY(Y: float): Sets a new y-coordinate.
+getZ(): Retrieves the z-coordinate.
+setZ(Z: float): Sets a new z-coordinate.
+
+**6. DroneOperator:**
+Purpose: Represents a user in the system.
+Properties:
+username: DroneOperator's username.
+password: DroneOperator's password (securely hashed or encrypted).
+Methods:
+getUsername(): Retrieves the username.
+getPassword(): Retrieves the password.
+setUsername(username: string): Sets a new username.
+setPassword(password: string): Sets a new password.
+
+**7. DesktopApp:**
+Purpose: Represents the desktop application for interacting with the drone.
+Methods:
+login(): Authenticates a user.
+isConnected(): Checks if the app is connected.
+receiveData(): Receives data from drone.
+
+**8. Drone:**
+Purpose: Represents the drone in the system.
+Properties:
+location: Instance of Coordinate representing the current location.
+distanceSensor: Instance of DistanceSensor.
+mineSensor: Instance of MineSensor for mine detection.
+controller: Instance of ArduinoController for controlling drone.
+mines: Instances of mine coordinates.
+Methods:
+getLocation(): Retrieves the current location.
+getMineDetector(): Retrieves the MineSensor.
+setLocation(location: Coordinate): Sets a new location.
+start(): Starts the drone.
+stop(): Stops the drone.
+startSensors(): Activates sensors.
+
+**9. ArduinoController:**
+Purpose: Represents the controller for drone.
+Methods:
+controlDrone(): Controls the drone operations.
+
+**Relationships:**
+There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines).
+A Drone can has to have between 1 and 6 DistanceSensors.
+There is only 1 DesktopApp, which can have more than 1 DroneOperators.
+A MineSensor has to have only 1 MetalSensor.
