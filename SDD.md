@@ -321,6 +321,7 @@ A MineSensor has to have only 1 MetalSensor.
   <b>Figure 7 </b> Project Components of Mine Detection Drone
 </p>
 <br> <br>
+
 # 3. USE CASE REALIZATIONS
 
 ## 3.1 Drone Control Interface
