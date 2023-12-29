@@ -214,7 +214,7 @@ Methods:
 controlDrone(): Controls the drone operations.
 
 **Relationships:**
-<p>There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines).</p>
+<b>There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines).</b>
 <p>A Drone can has to have between 1 and 6 DistanceSensors.</p>
 There is only 1 DesktopApp, which can have more than 1 DroneOperators.
 A MineSensor has to have only 1 MetalSensor.
@@ -252,7 +252,7 @@ Figure 6 shows the activity diagram of the mine detection drone. The pilot opera
 **Precondition:** Pilot must move the drone into the designated mine area.
 
 **Basic Sequence:**
-1.	Pilot must start the drone.
+1.	The pilot must start the drone.
 2.	Pilot must take off the drone from the safe area by using controller.
 3.	The pilot moves the drone from a safe zone towards the designated mine area.
 4.	The pilot scans in the designated mine area for approximately 12-15 minutes.
