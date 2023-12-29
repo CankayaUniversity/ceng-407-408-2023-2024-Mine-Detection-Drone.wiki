@@ -215,7 +215,7 @@ controlDrone(): Controls the drone operations.
 
 **Relationships:**
 <p>There is only 1 Drone, which has at least 1 (its own) coordinates and n more (those of mines).</p>
-A Drone can has to have between 1 and 6 DistanceSensors.
+<p>A Drone can has to have between 1 and 6 DistanceSensors.</p>
 There is only 1 DesktopApp, which can have more than 1 DroneOperators.
 A MineSensor has to have only 1 MetalSensor.
 
