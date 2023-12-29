@@ -90,3 +90,35 @@ UML DIAGRAM | It is a modelling language which is used in Software Engineering.
   The hardware part of the project involves configuring the drone's components and integrating metal detection sensors for data collection. By using Arduino libraries for sensor integration, we aim to enhance the accuracy and efficiency of our mine detection system.
 
   Our common goal is not only to achieve a successful prototype but also to document and share the learning experiences and challenges encountered throughout the project. This collaboration aims to combine software, hardware, and mechanical engineering skills, fostering a comprehensive understanding of interdisciplinary technologies.
+
+# 2. ARCHITECTURE DESIGN
+
+## 2.1 Design Approach
+
+We prefer Kanban, a Scrum-like methodology, to manage our project efficiently and effectively. Kanban allows visual tracking of tasks and arranging them on a board using a drag-and-drop method. 
+  
+During our regular meetings held every week, we discuss the project's progress, pending tasks, the status of work, and their priorities. Using task cards on the Kanban board, we track every stage of the project step by step and easily identify completed tasks. This facilitates task monitoring, priority setting, and task allocation among team members. 
+
+The flexibility of the Kanban methodology enables each team member to easily see their tasks and progress, thereby contributing to the overall advancement of the project. The Kanban board we review during our weekly meetings provides a clear overview of the status of tasks and the general direction of the project. This methodology aims to enhance intra-team communication while ensuring that the project progresses on time and as planned.
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/b63af9d0-75c3-457c-9c55-4495bda828f2" height="400">
+</p>
+<p align="center">
+  <b>Figure 1 </b> Kanban Board for CENG and SENG
+</p>
+
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/4e4a4c6b-6da8-4808-a5f7-0340db99640e" height="400">
+</p>
+<p align="center">
+  <b>Figure 2 </b> Kanban Board for ME
+</p>
+
+<p align="center">
+<img src="![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/assets/148012551/0c052234-e52b-4116-bfd7-2bcb0c8ec53f)">
+</p>
+<p align="center">
+  <b>Figure 3 </b> Work Plan
+</p>
+
