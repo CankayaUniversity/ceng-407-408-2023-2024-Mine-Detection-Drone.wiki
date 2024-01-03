@@ -255,7 +255,7 @@ A MineSensor has to have only 1 MetalSensor.
   <b>Figure 5 </b> Sequence Diagram of Mine Detection Drone Project
 </p>
 <br> <br>
-<p>&nbsp;&nbsp;&nbsp; The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it. </p>
+<p>&nbsp;&nbsp;&nbsp; The pilot will start and take off the drone. It will be moved towards the target area. If there is any mines in the target area, the drone will detect with its mine sensor. Also, if the drone detects any mines, mine sensor will start beeping and notify the pilot. At the same time, arduino will send the locations of the detected mines to the drone operator via the desktop application. When the scanning process is done, the pilot will land the drone and turn it off. </p>
 
 ### 2.1.3 Activity Diagram
 
