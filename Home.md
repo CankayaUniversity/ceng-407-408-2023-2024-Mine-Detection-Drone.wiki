@@ -14,5 +14,5 @@
 * [SRS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/wiki/SRS)
 * [Web Page](https://utkugokmen.wixsite.com/mine-detection-drone)
 * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/wiki/SDD)
-* [Project Report PDF](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/files/13843540/Project.Report.pdf)
+* [Project Report PDF](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/"C:\Users\use\Downloads\seng492\Project_Report[1] (1).docx")
 
