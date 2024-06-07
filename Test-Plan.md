@@ -36,6 +36,9 @@ DB | Database
 MS | Metal Sensor (FLC 100)
 DS | Distance Sensor (Lidar)
 REF | Reference button
+BTW | Between
+RF | NRF24L01 (communication module)
+COM | Communication
 
 # 2. FEATURES TO BE TESTED
 
@@ -181,7 +184,7 @@ BUZZER.02 | High | Buzzer beeps when the metal sensor detects any metal.
 
 TC ID | Priority | Scenario Description
 -- | -- | --
-REF.BUTTON.01 | High | When the person who sits in front of the computer presses the reference button, the reference value of the metal change.
+REF.BUTTON.01 | High | When the person who sits in front of the computer presses the reference button, the reference value of the metal changes.
 
 TC ID | Priority | Scenario Description
 -- | -- | --
@@ -220,8 +223,19 @@ TC ID | Priority | Scenario Description
 -- | -- | --
 USER.DATA_ACCESS.01 | High | User accesses data of sensors after logging.
 
+## 5.5 Communication
 
+### 5.5.1 Subfeatures to be tested
 
+#### 5.4.1.1 COM.BTW_RF
+Test whether NRF24L01 works smoothly or not.
+* COM.BTW_RF.01: The NRF24L01 which is on mechanism communicates, sends, and gets the data correctly.
+* COM.BTW_RF.02: The NRF24L01 which connects with the computer communicates, sends, and gets the data correctly.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+COM.BTW_RF.01 | High | The NRF24L01 which is on mechanism communicates, sends, and gets the data correctly.
+COM.BTW_RF.02 | High | The NRF24L01 which connects with the computer communicates, sends, and gets the data correctly.
 
 
 
