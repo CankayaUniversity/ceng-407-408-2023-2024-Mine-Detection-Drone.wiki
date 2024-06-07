@@ -13,6 +13,7 @@
 - [5. TEST DESIGN SPECIFICATIONS](#test-design-and-specifications)
   - [5.1 Graphical User Interface (GUI)](#graphical-user-interface)
     - [5.1.1. Subfeatures to be tested](#subfeatures-to-be-tested)
+      - [5.1.1.1 UI.LOGIN](#ui-login)
 
 
 # 1. INTRODUCTION
