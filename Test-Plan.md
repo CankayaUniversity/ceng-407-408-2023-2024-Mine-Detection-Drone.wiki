@@ -519,7 +519,39 @@ Cleanup | Stop the arduinos.
 Result | It was done without any problems.
 
 ## 6.18 BUZZER.01
+
+Titles | Information
+-- | --
+TC_ID | BUZZER.01
+Purpose | Verify the buzzer beeps before starting the mechanism.
+Priority | Medium
+Estimated Time Needed | 2 Minutes.
+Dependency | Arduinos must be ready.
+Setup | Arduinos must be ready.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | The buzzer beeps.
+Verify | Verify that the buzzer works.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.19 BUZZER.02
+
+Titles | Information
+-- | --
+TC_ID | BUZZER.02
+Purpose | Verify the buzzer beeps when the metal sensor detects any metal.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | Arduinos must be ready. Communication must be work.
+Setup | Ready the arduinos and prepare a metal object.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Move the mechanism to the metal object.
+Procedure Step 3 | The metal sensor detects the metal object.
+Procedure Step 4 | The buzzer beeps while the metal object is detected via the metal sensor.
+Verify | Verify that the buzzer works.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.20 REF.BUTTON.01
 ## 6.21 SERVO.BUTTON.01
 ## 6.22 SERVO.BUTTON.02
