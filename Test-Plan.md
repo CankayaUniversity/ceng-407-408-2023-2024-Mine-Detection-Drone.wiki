@@ -35,6 +35,7 @@ UI | User Interface (UI)
 DB | Database
 MS | Metal Sensor (FLC 100)
 DS | Distance Sensor (Lidar)
+REF | Reference button
 
 # 2. FEATURES TO BE TESTED
 
@@ -148,6 +149,16 @@ Test the buzzer beeps.
 * BUZZER.01: Buzzer beeps before starting the mechanism.
 * BUZZER.02: Buzzer beeps when the metal sensor detects any metal.
 
+#### 5.3.1.4 REF.BUTTON
+Test the reference button works.
+* REF.BUTTON.01: When the person who sits in front of the computer presses the reference button, the reference value of the metal change.
+
+#### 5.3.1.5 SERVO.BUTTON
+Test the button that controls the servo motor works.
+* SERVO.BUTTON.01: The servo motor starts to move clockwise and the mechanism goes down after the first press.
+* SERVO.BUTTON.02: The servo motor moves only according to the data coming from the distance sensor (Lidar) after the second press.
+* SERVO.BUTTON.03: The servo motor starts to move counterclockwise and the mechanism goes up after the third press.
+
 ### 5.3.2 Test Cases
 
 TC ID | Priority | Scenario Description
@@ -168,10 +179,46 @@ TC ID | Priority | Scenario Description
 BUZZER.01 | Medium | Buzzer beeps before starting the mechanism.
 BUZZER.02 | High | Buzzer beeps when the metal sensor detects any metal.
 
+TC ID | Priority | Scenario Description
+-- | -- | --
+REF.BUTTON.01 | High | When the person who sits in front of the computer presses the reference button, the reference value of the metal change.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+SERVO.BUTTON.01 | High | The servo motor starts to move clockwise and the mechanism goes down after first pressed.
+SERVO.BUTTON.02 | High | The servo motor moves only according to the data coming from the distance sensor (Lidar) after the second press.
+SERVO.BUTTON.03 | High | The servo motor starts to move counterclockwise and the mechanism goes up after the third press.
 
 
+## 5.4 User Management
 
+### 5.4.1 Subfeatures to be tested
 
+#### 5.4.1.1 USER.REG
+Test the user registration functionality.
+* USER.REG.01: User registration
+
+#### 5.4.1.2 USER.LOGIN
+Test the user login functionality.
+* USER.LOGIN.01: User login.
+
+#### 5.3.1.3 USER.DATA_ACCESS
+Ensure users can access sensor data after logging in.
+* USER.DATA_ACCESS.01: User accesses data of sensors after logging.
+
+### 5.4.2 Test Cases
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+USER.REG.01 | High | User registration.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+USER.LOGIN.01 | High | User login.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+USER.DATA_ACCESS.01 | High | User accesses data of sensors after logging.
 
 
 
