@@ -540,9 +540,42 @@ Procedure Step 2 | Navigate to the sensor data page.
 Verify | Verify that the data from the metal and distance sensors is displayed correctly.
 Cleanup | Logout.
 Result | It was done without any problems.
-## 6.27 COM.BTW_RF.01 
+
+## 6.27 COM.BTW_RF.01
+
+Titles | Information
+-- | --
+TC_ID | COM.BTW_RF.01
+Purpose | Verify that communication between NRF24L01s is working.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Arduinos must be ready. Also, the user must be logged in.
+Setup | Both the transmitter and the reciever arduinos must be ready.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | This RF module sends the metal and distance data to the other module.
+Procedure Step 3 | The RF module that connects with the computer gets the data.
+Procedure Step 4 | The RF module that connects with the computer gets the data.
+Verify | Verify that the communication is working and the data is transferred.
+Cleanup | Turn off the arduinos and stop the mechanism.
+Result | It was done without any problems.
+
 ## 6.28 COM.BTW_RF.02
 
+Titles | Information
+-- | --
+TC_ID | COM.BTW_RF.02
+Purpose | Verify that communication between NRF24L01s is working.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Arduinos must be ready. Also, the user must be logged in.
+Setup | Both the transmitter and the reciever arduinos must be ready.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | This RF module sends the button signals.
+Procedure Step 3 | The RF module that connects with the drone gets the button pressed.
+Procedure Step 4 | The mechanism starts.
+Verify | Verify that the communication is working and the data is transferred.
+Cleanup | Turn off the arduinos and stop the mechanism.
+Result | It was done without any problems.
 
 
 
