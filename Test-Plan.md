@@ -64,18 +64,514 @@ Tests the user registration, login, and access to sensor data from the MySQL dat
 ### 5.1.1 Subfeatures to be tested
 
 #### 5.1.1.1 UI.LOGIN
+Test the user login functionality with both valid and invalid credentials.
+* UI.LOGIN.01: Login with valid username and password.
+* UI.LOGIN.02: Login with invalid username and password.
+* UI.LOGIN.BTN: Verify the login button functionality.
 
-## 1.3 Glossary
-Term | Definition
--- | --
-Data Processing | The collection,   manipulation, analysis, and interpretation of information gathered by sensors and detection tools installed on the drone, aimed at identifying and presenting mine detection data accurately.
-Real-time Monitoring | Continuous,   live monitoring and observation of the aerial vehicle's status, sensor data,   and mine detection information during its operation.
-Delay | To postpone or put off an action or event to a later time; to make something happen at a time later than originally planned or expected.
-Compatible | Able to exist or perform in harmonious or agreeable combination;   capable of existing or working together without conflict.
-Jeopardizing | Placing something or someone into a situation where there is a risk of loss, harm, or danger; putting at risk or endangering.
-Rotary-wing | An aircraft capable of lift and propulsion through horizontally spinning wings, known as rotors; typically used to refer to helicopters and other rotorcraft that utilize rotating wings for lift and propulsion.
-Instantaneous | Occurring or done in an instant; happening or done immediately or instantly without any noticeable delay.
-Cohesive | Unified, forming a whole; characterized by or causing cohesion, the act or state of sticking together firmly and forming a united whole.
-Collision | The action of two or more objects hitting each other with force; an instance of conflict or opposition between ideas, interests, or people.
-Seamless | Smoothly continuous or flowing; having no interruptions, gaps, or irregularities; without seams or obvious transitions between parts.
-Proximity | Nearness in space, time, or relationship; the state of being close to something or someone in distance or time.
+#### 5.1.1.2 UI.DISPLAY_DATA
+Ensure sensors data is displayed correctly in the user interface.
+* UI.DISPLAY_DATA.01: Display metal sensor (FLC 100) data.
+* UI.DISPLAY_DATA.02: Display distance sensor (Lidar) data.
+
+#### 5.1.1.3 UI.DATA_MSG
+Validate that error messages are displayed correctly and are user-friendly.
+* UI.ERROR_MSG.01: Display error messages correctly.
+
+#### 5.1.1.4 UI.DATA_SAVE
+Verify that user data is correctly saved to the MySQL database.
+* UI.DATA_SAVE.01: Save user data to the MySQL database correctly.
+
+### 5.1.2 Test Cases
+TC ID | Priority | Scenario Description
+-- | -- | --
+UI.LOGIN.01 | High | Login with valid username and password.
+UI.LOGIN.02 | High | Login with invalid username and password.
+UI.LOGIN.BTN | High | Verify the login button functionality.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+UI.DISPLAY_DATA.01 | High | Display metal sensor (FLC 100) data.
+UI.DISPLAY_DATA.02 | High | Display distance sensor (Lidar) data.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+UI.ERROR_MSG.01 | Medium | Display error messages correctly.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+UI.DATA_SAVE.01 | High | Save users' data to the database.
+
+## 5.2 Drone Movement
+
+### 5.2.1 Subfeatures to be tested
+
+#### 5.2.1.1 DRONE.MOVEMENT
+Test the drone’s ability to move in different directions.
+* DRONE.MOVEMENT.01: Drone moves to the right.
+* DRONE.MOVEMENT.02: Drone moves to the left.
+* DRONE.MOVEMENT.03: Drone moves up.
+* DRONE.MOVEMENT.04: Drone moves down.
+* DRONE.MOVEMENT.05: Drone moves forward.
+* DRONE.MOVEMENT.06: Drone flies stable.
+
+### 5.2.2 Test Cases
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+DRONE.MOVEMENT.01 | High | Drone moves to the right.
+DRONE.MOVEMENT.02 | High | Drone moves to the left.
+DRONE.MOVEMENT.03 | High | Drone moves up.
+DRONE.MOVEMENT.04 | High | Drone moves down.
+DRONE.MOVEMENT.05 | High | Drone moves forward.
+DRONE.MOVEMENT.06 | High | Drone flies stable.
+
+## 5.3 Mechanism Under The Drone and Sensors
+
+### 5.3.1 Subfeatures to be tested
+
+#### 5.3.1.1 DRONE.MS
+Validate the metal sensor’s ability to detect metal objects.
+* DRONE.MS.01: Metal sensor (FLC 100) detects metals.
+
+#### 5.3.1.2 DRONE.DS
+Ensure the distance sensor correctly detects obstacles.
+* DRONE.DS.01: Distance sensor (Lidar) detects an obstacle. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
