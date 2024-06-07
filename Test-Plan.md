@@ -237,14 +237,95 @@ TC ID | Priority | Scenario Description
 COM.BTW_RF.01 | High | The NRF24L01 which is on mechanism communicates, sends, and gets the data correctly.
 COM.BTW_RF.02 | High | The NRF24L01 which connects with the computer communicates, sends, and gets the data correctly.
 
+# 6. DETAILED TEST CASES
 
+## 6.1 UI.LOGIN.01
 
+Title | Information
+-- | --
+TC_ID | UI.LOGIN.01
+Purpose | Verify successful login with valid credentials.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | None
+Setup | Ensure a valid user is registered in the MySQL database.
+Procedure Step 1 | Navigate to the login page.
+Procedure Step 2 | Enter a valid username and password.
+Procedure Step 3 | Click the "Login" button.
+Verify | Verify that the login is successful and the main page is displayed.
+Cleanup | Logout.
+Result | It was done without any problems.
 
+## 6.2 UI.LOGIN.02
 
+TC_ID | UI.LOGIN.02
+Purpose | Verify login failure with invalid credentials.
+Priority | Medium
+Estimated Time Needed | 2 Minutes
+Dependency | None
+Setup | Ensure no user is registered with the provided credentials.
+Procedure Step 1 | Navigate to the login page.
+Procedure Step 2 | Enter a invalid username and password.
+Procedure Step 3 | Click the "Login" button.
+Verify | Verify that an "Invalid username or password" error message is displayed.
+Cleanup | Close the login page.
+Result | It was done without any problems.
 
+## 6.3 UI.LOGIN.BTN
 
+TC_ID | UI.LOGIN.BTN
+Purpose | Verify the login button functionality.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | None
+Setup | Ensure the login button is visible and clickable.
+Procedure Step 1 | Navigate to the login page.
+Procedure Step 2 | Verify the login button is visible..
+Procedure Step 3 | Click the login button without entering any credentials.
+Verify | Verify that an error message prompts the user to enter credentials.
+Cleanup | Close the login page.
+Result | It was done without any problems.
 
+## 6.4 UI.DISPLAY_DATA.01
 
+TC_ID | UI.DISPLAY_DATA.01
+Purpose | Ensure that metal sensor (FLC 100) data is displayed correctly.
+Priority | High
+Estimated Time Needed | 1 Minutes
+Dependency | None
+Setup | Ensure the login button is visible and clickable.
+Procedure Step 1 | Navigate to the login page.
+Procedure Step 2 | Verify the login button is visible..
+Procedure Step 3 | Click the login button without entering any credentials.
+Verify | Verify that an error message prompts the user to enter credentials.
+Cleanup | Close the login page.
+Result | It was done without any problems.
+
+ 
+## 6.5 UI.DISPLAY_DATA.02
+## 6.6 UI.ERROR_MSG.01
+## 6.7 UI.DATA_SAVE.01
+## 6.8 DRONE.MOVEMENT.01
+## 6.9 DRONE.MOVEMENT.02
+## 6.10 DRONE.MOVEMENT.03
+## 6.11 DRONE.MOVEMENT.04
+## 6.12 DRONE.MOVEMENT.05
+## 6.13 DRONE.MOVEMENT.06
+## 6.14 DRONE.MS.01
+## 6.15 DRONE.DS.01
+## 6.16 SERVO.MOVEMENT.01
+## 6.17 SERVO.MOVEMENT.02
+## 6.18 BUZZER.01
+## 6.19 BUZZER.02
+## 6.20 REF.BUTTON.01
+## 6.21 SERVO.BUTTON.01
+## 6.22 SERVO.BUTTON.02
+## 6.23 SERVO.BUTTON.03
+## 6.24 USER.REG.01
+## 6.25 USER.LOGIN.01
+## 6.26 USER.DATA_ACCESS.01
+## 6.27 COM.BTW_RF.01 
+## 6.28 COM.BTW_RF.02
 
 
 
