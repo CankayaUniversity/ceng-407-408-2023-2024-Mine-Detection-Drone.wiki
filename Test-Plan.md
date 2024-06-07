@@ -241,7 +241,7 @@ COM.BTW_RF.02 | High | The NRF24L01 which connects with the computer communicate
 
 ## 6.1 UI.LOGIN.01
 
-Title | Information
+Titles | Information
 -- | --
 TC_ID | UI.LOGIN.01
 Purpose | Verify successful login with valid credentials.
@@ -258,6 +258,8 @@ Result | It was done without any problems.
 
 ## 6.2 UI.LOGIN.02
 
+Titles | Information
+-- | --
 TC_ID | UI.LOGIN.02
 Purpose | Verify login failure with invalid credentials.
 Priority | Medium
@@ -273,6 +275,8 @@ Result | It was done without any problems.
 
 ## 6.3 UI.LOGIN.BTN
 
+Titles | Information
+-- | --
 TC_ID | UI.LOGIN.BTN
 Purpose | Verify the login button functionality.
 Priority | High
@@ -288,31 +292,198 @@ Result | It was done without any problems.
 
 ## 6.4 UI.DISPLAY_DATA.01
 
+Titles | Information
+-- | --
 TC_ID | UI.DISPLAY_DATA.01
 Purpose | Ensure that metal sensor (FLC 100) data is displayed correctly.
 Priority | High
-Estimated Time Needed | 1 Minutes
+Estimated Time Needed | 2 Minutes
+Dependency | User must be logged in.
+Setup | Ensure the metal sensor data is available in the system.
+Procedure Step 1 | Login to the user interface.
+Procedure Step 2 | Navigate to the sensor data display page.
+Verify | Verify that data from the metal sensor is correctly displayed.
+Cleanup | Logout.
+Result | It was done without any problems.
+
+## 6.5 UI.DISPLAY_DATA.02
+
+Titles | Information
+-- | --
+TC_ID | UI.DISPLAY_DATA.02
+Purpose | Ensure that distance sensor (Lidar) data is displayed correctly.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | User must be logged in.
+Setup | Ensure the distance sensor data is available in the system.
+Procedure Step 1 | Login to the user interface.
+Procedure Step 2 | Navigate to the sensor data display page.
+Verify | Verify that data from the distance sensor is correctly displayed.
+Cleanup | Logout.
+Result | It was done without any problems.
+
+## 6.6 UI.ERROR_MSG.01
+
+Titles | Information
+-- | --
+TC_ID | UI.ERROR_MSG.01
+Purpose | Validate the display of error messages.
+Priority | Low
+Estimated Time Needed | 2 Minutes
 Dependency | None
-Setup | Ensure the login button is visible and clickable.
-Procedure Step 1 | Navigate to the login page.
-Procedure Step 2 | Verify the login button is visible..
-Procedure Step 3 | Click the login button without entering any credentials.
-Verify | Verify that an error message prompts the user to enter credentials.
+Setup | System must be configured to generate error messages.
+Procedure Step 1 | Perform an invalid action (e.g., enter an incorrect password).
+Verify | Verify that the error message is correctly and user-friendly displayed.
 Cleanup | Close the login page.
 Result | It was done without any problems.
 
- 
-## 6.5 UI.DISPLAY_DATA.02
-## 6.6 UI.ERROR_MSG.01
 ## 6.7 UI.DATA_SAVE.01
+
+Titles | Information
+-- | --
+TC_ID | UI.DATA_SAVE.01
+Purpose | Verify that user data is correctly saved to the database.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | MySQL database must be operational.
+Setup | Ensure the database connection is established and functional.
+Procedure Step 1 | Navigate to the user registration page.
+Procedure Step 2 | Enter new user information and click "Register".
+Verify | Verify that the user data is correctly saved in the database by checking the database records.
+Cleanup | Return to the login page.
+Result | It was done without any problems.
+
 ## 6.8 DRONE.MOVEMENT.01
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MOVEMENT.01
+Purpose | Verify the drone's ability to move to the right.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Drone must be operational.
+Setup | Drone and controller must be ready.
+Procedure Step 1 | Start the drone.
+Procedure Step 3 | Start the drone flight.
+Procedure Step 2 | Press the right movement button on the controller.
+Verify | Verify that the drone moves to the right.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.9 DRONE.MOVEMENT.02
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MOVEMENT.02
+Purpose | Verify the drone's ability to move to the left.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Drone must be operational.
+Setup | Drone and controller must be ready.
+Procedure Step 1 | Start the drone.
+Procedure Step 2 | Start the drone flight.
+Procedure Step 3 | Press the left movement button on the controller.
+Verify | Verify that the drone moves to the left.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.10 DRONE.MOVEMENT.03
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MOVEMENT.03
+Purpose | Verify the drone's ability to move up.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Drone must be operational.
+Setup | Drone and controller must be ready.
+Procedure Step 1 | Start the drone.
+Procedure Step 2 | Start the drone flight.
+Procedure Step 3 | Press the up movement button on the controller.
+Verify | Verify that the drone moves up.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.11 DRONE.MOVEMENT.04
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MOVEMENT.04
+Purpose | Verify the drone's ability to move down.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Drone must be operational.
+Setup | Drone and controller must be ready.
+Procedure Step 1 | Start the drone.
+Procedure Step 2 | Start the drone flight.
+Procedure Step 3 | Press the down movement button on the controller.
+Verify | Verify that the drone moves down.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.12 DRONE.MOVEMENT.05
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MOVEMENT.05
+Purpose | Verify the drone's ability to move forward.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Drone must be operational.
+Setup | Drone and controller must be ready.
+Procedure Step 1 | Start the drone.
+Procedure Step 2 | Start the drone flight.
+Procedure Step 3 | Press the forward movement button on the controller.
+Verify | Verify that the drone moves forward.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.13 DRONE.MOVEMENT.06
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MOVEMENT.06
+Purpose | Verify the drone's ability to move.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | Drone must be operational.
+Setup | Drone and controller must be ready.
+Procedure Step 1 | Start the drone.
+Procedure Step 2 | Start the drone flight.
+Procedure Step 3 | Try to fly the drone stable.
+Verify | Verify that the drone flies stable.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.14 DRONE.MS.01
+
+Titles | Information
+-- | --
+TC_ID | DRONE.MS.01
+Purpose | Validate that the metal sensor detects metal objects.
+Priority | High
+Estimated Time Needed | During drone flight.
+Dependency | The drone must be operational and the metal sensor must be active.
+Setup | Prepare a metal object.
+Procedure Step 1 | Start the drone and fly it near the metal object.
+Verify | Verify that the metal sensor detects the metal and sends the data to the user interface.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
+
 ## 6.15 DRONE.DS.01
+
+Titles | Information
+-- | --
+TC_ID | DRONE.DS.01
+Purpose | Ensure the distance sensor detects obstacles.
+Priority | High
+Estimated Time Needed | During drone flight.
+Dependency | The drone must be operational and the distance sensor must be active.
+Setup | Prepare an obstacle.
+Procedure Step 1 | Start the drone and fly it near the obstacle.
+Verify | Verify that the distance sensor detects the obstacle and moves up the mechanism.
+Cleanup | Safely stop and power off the drone.
+Result | It was done without any problems.
 ## 6.16 SERVO.MOVEMENT.01
 ## 6.17 SERVO.MOVEMENT.02
 ## 6.18 BUZZER.01
@@ -322,8 +493,53 @@ Result | It was done without any problems.
 ## 6.22 SERVO.BUTTON.02
 ## 6.23 SERVO.BUTTON.03
 ## 6.24 USER.REG.01
+
+Titles | Information
+-- | --
+TC_ID | USER.REG.01
+Purpose | Verify that a new user can register successfully.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | MySQL database must be operational.
+Setup | MySQL database must be ready.
+Procedure Step 1 | Navigate to the user registration page.
+Procedure Step 2 | Enter new user information and click "Register".
+Verify | Verify that the user is successfully registered.
+Cleanup | Return to the login page.
+Result | It was done without any problems.
+
 ## 6.25 USER.LOGIN.01
+
+Titles | Information
+-- | --
+TC_ID | USER.LOGIN.01
+Purpose | Verify that a registered user can log in successfully.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | User must be registered.
+Setup | MySQL database must have a registered user.
+Procedure Step 1 | Navigate to the login page.
+Procedure Step 2 | Enter the username and password.
+Procedure Step 3 | Click the "Login" button.
+Verify | Verify that the user is successfully logged in.
+Cleanup | Close the login page.
+Result | It was done without any problems.
+
 ## 6.26 USER.DATA_ACCESS.01
+
+Titles | Information
+-- | --
+TC_ID | USER.DATA_ACCESS.01
+Purpose | Ensure users can access sensor data after logging in.
+Priority | High
+Estimated Time Needed | 2 Minutes
+Dependency | User must be logged in.
+Setup | The metal sensor and distance sensor data must be available.
+Procedure Step 1 | Login to the user interface.
+Procedure Step 2 | Navigate to the sensor data page.
+Verify | Verify that the data from the metal and distance sensors is displayed correctly.
+Cleanup | Logout.
+Result | It was done without any problems.
 ## 6.27 COM.BTW_RF.01 
 ## 6.28 COM.BTW_RF.02
 
