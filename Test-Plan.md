@@ -553,10 +553,73 @@ Cleanup | Stop the arduinos.
 Result | It was done without any problems.
 
 ## 6.20 REF.BUTTON.01
+
+Titles | Information
+-- | --
+TC_ID | REF.BUTTON.01
+Purpose | Verify the reference button works.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | Arduinos must be ready. Communication must be work.
+Setup | Ready the arduinos and prepare a metal object.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Start the mechanism from the surface.
+Procedure Step 3 | Press the reference button after moving the mechanism cause metal values will change even there is no metal.
+Procedure Step 4 | The reference value changes.
+Verify | Verify that the reference button works.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.21 SERVO.BUTTON.01
+
+Titles | Information
+-- | --
+TC_ID | SERVO.BUTTON.01
+Purpose | Verify the servo motor starts to move clockwise and the mechanism goes down after first pressed.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | NRF24L01 communication modules and the arduinos must be ready.
+Setup | Pressed the button to rotate the servo motor.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Press the button from the arduino that connects with the computer to rotate the servo motor clockwise.
+Procedure Step 3 | The mechanism goes down until reaches 50 cm from the ground.
+Verify | Verify that the servo motor rotates clockwise and the mechanism goes down.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.22 SERVO.BUTTON.02
+
+Titles | Information
+-- | --
+TC_ID | SERVO.BUTTON.02
+Purpose | Verify the servo motor starts to move counterclockwise and the mechanism goes up after second pressed.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | NRF24L01 communication modules and the arduinos must be ready.
+Setup | Pressed the button to rotate the servo motor.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Press the button two times from the arduino that connects with the computer to rotate the servo motor counterclockwise.
+Procedure Step 3 | The mechanism goes up until press the button third time.
+Verify | Verify that the servo motor rotates counterclockwise and the mechanism goes up.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.23 SERVO.BUTTON.03
 
+Titles | Information
+-- | --
+TC_ID | SERVO.BUTTON.03
+Purpose | Verify the servo motor stops moving after third pressed.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | NRF24L01 communication modules and the arduinos must be ready.
+Setup | Pressed the button to rotate the servo motor.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Press three times the button from the arduino that connects with the computer.
+Procedure Step 3 | The mechanism stops moving.
+Verify | Verify that the servo motor stops rotation.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
 
 ## 6.24 USER.REG.01
 
