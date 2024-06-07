@@ -12,6 +12,8 @@
 - [4. Referances](#referances)
 - [5. TEST DESIGN SPECIFICATIONS](#test-design-and-specifications)
   - [5.1 Graphical User Interface (GUI)](#graphical-user-interface)
+    - [5.1.1. Subfeatures to be tested](#subfeatures-to-be-tested)
+
 
 # 1. INTRODUCTION
 
