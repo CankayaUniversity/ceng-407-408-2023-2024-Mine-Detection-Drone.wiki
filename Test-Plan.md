@@ -9,31 +9,61 @@
   - [2.3 User and Password Management](#user-and-password-management)
 - [3. ITEM PASS/FAIL CRITERIA](#item-pass-or-fail-criteria)
   - [3.1 Exit Criteria](#exit-criteria)
-- [4. Referances](#referances)
+- [4. REFERENCES(#references)
 - [5. TEST DESIGN SPECIFICATIONS](#test-design-and-specifications)
   - [5.1 Graphical User Interface (GUI)](#graphical-user-interface)
     - [5.1.1. Subfeatures to be tested](#subfeatures-to-be-tested)
       - [5.1.1.1 UI.LOGIN](#ui-login)
+      - [5.1.1.2 UI.DISPLAY_DATA](#ui-display-data)
+      - [5.1.1.3 UI.DATA_MSG](#ui-data-msg)
+      - [5.1.1.4 UI.DATA_SAVE](#ui-data-save)
+  - [5.2 Test Cases](#test-cases)
 
 
 # 1. INTRODUCTION
 
-## 1.1 Purpose
-This Software Requirements Document (SRS) defines the software requirements of the Mine detection project, focusing on the design and functionality of the drone used for safe mine detection. This project aims to safely detect mines using a drone controlled by the pilot and convey information about the detected mines to the drone operator. The project's purposes include: 
+## 1.1 Overview
+This document is prepared to test the user interface, drone movement and sensors, and user management system components of the Mine Detection Drone project.
 
-* Accurately processing and presenting mine detection data to drone operators. 
-* Ensuring control and management of the drone used for mine detection. 
-* Supporting the operator in controlling the drone safely.
+## 1.2 Scope
+This document encapsulates the test plan, test design specifications, and the cases.
 
-## 1.2 Scope of Project
-In military operations, mines have been used for various purposes such as slowing down operations, causing material damage to enemy forces, and inflicting casualties. However, due to the lack of a mine detector that provides definite results and the slow and hazardous nature of ground-based scans, the significance of using drones for mine detection has emerged. This study aims to design a modular mine detector compatible with rotary-wing unmanned drones.
+## 1.3 Terminology
+Acronym | Definition
+-- | --
+UI | User Interface (UI)
+DB | Database
+MS | Metal Sensor (FLC 100)
+DS | Distance Sensor (Lidar)
 
-Mine detection drone operations will facilitate operations in areas inaccessible to ground forces or where land transportation is difficult, thereby enhancing reliability. This method differs from mine detectors integrated into unmanned ground vehicles; whereas ground vehicles carry the risk of setting off mines, drones conducting scans can avoid this risk, thereby enhancing the secrecy and safety of operations.
+# 2. FEATURES TO BE TESTED
 
-In this study, mechanical, software, and computer engineers will collaborate to design a low-cost, high-quality rotary-wing drone suitable for military use. The goal is to rectify the accuracy deficiencies in current mine detection methods and eliminate the security risks associated with ground-based scans. Initially, calculations necessary for the drone to perform various maneuvers like balancing and flying will be executed and then translated into software. Subsequently, the mine detection drone will be lifted from a safe area using remote control and directed to the designated zone to commence mine search operations. This flight will last approximately 12-15 minutes. In addition, depending on the quality of the controller and the drone, the achievable flight time and distance will either increase or decrease. As the quality decreases, the duration and distance decrease, and as it increases, the duration and distance will increase as well. An interface allowing drone operators to operate the drone will be developed, facilitating interaction between the drone and the drone operator.
+## 2.1 User Interface (UI)
+Test the functionality of user interface components such as user login, data display, and system messages.
 
-The drone will fly in a controlled manner within a specified distance which is at least 40 centimeters above the ground, maintaining the necessary proximity for mine detection without compromising the vehicle's safety. Since the pilot cannot ascertain ground contact while operating the vehicle, sensor software is planned for this control. The drone will communicate the detected mine locations to the drone operator with the assistance of the mine detector, utilizing software for this communication.
+## 2.2 Drone Movement and Sensors
+Test the drone’s movement (right, left, up, forward) and the functionality of metal and distance sensors.
 
+## 2.3 User and Password Management
+Tests the user registration, login, and access to sensor data from the MySQL database.
+
+# 3. ITEM PASS/FAIL CRITERIA
+
+## 3.1 Exit Criteria
+
+* 100% of the test cases are executed
+* 99.9% of the test cases passed
+* All High and Medium Priority test cases passed
+
+# 4. REFERENCES
+
+# 5. TEST DESIGN SPECIFICATIONS
+
+## 5.1 User Interface (UI)
+
+### 5.1.1 Subfeatures to be tested
+
+#### 5.1.1.1 UI.LOGIN
 
 ## 1.3 Glossary
 Term | Definition
