@@ -9,7 +9,7 @@
   - [2.3 User and Password Management](#user-and-password-management)
 - [3. ITEM PASS/FAIL CRITERIA](#item-pass-or-fail-criteria)
   - [3.1 Exit Criteria](#exit-criteria)
-- [4. REFERENCES(#references)
+- [4. REFERENCES](#references)
 - [5. TEST DESIGN SPECIFICATIONS](#test-design-and-specifications)
   - [5.1 Graphical User Interface (GUI)](#graphical-user-interface)
     - [5.1.1. Subfeatures to be tested](#subfeatures-to-be-tested)
@@ -138,7 +138,35 @@ Validate the metal sensor’s ability to detect metal objects.
 Ensure the distance sensor correctly detects obstacles.
 * DRONE.DS.01: Distance sensor (Lidar) detects an obstacle. 
 
+#### 5.3.1.3 SERVO.MOVEMENT
+Test the servo motor works properly.
+* SERVO.MOVEMENT.01: The servo motor rotates clockwise. 
+* SERVO.MOVEMENT.02: The servo motor rotates counterclockwise. 
 
+#### 5.3.1.4 BUZZER
+Test the buzzer beeps.
+* BUZZER.01: Buzzer beeps before starting the mechanism.
+* BUZZER.02: Buzzer beeps when the metal sensor detects any metal.
+
+### 5.3.2 Test Cases
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+DRONE.MS.01 | High | Metal sensor (FLC 100) detects metals.
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+DRONE.DS.01 | High | Distance sensor (Lidar) detects an obstacle. 
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+SERVO.MOVEMENT.01 | High | The servo motor rotates clockwise. 
+SERVO.MOVEMENT.02 | High | The servo motor rotates counterclockwise. 
+
+TC ID | Priority | Scenario Description
+-- | -- | --
+BUZZER.01 | Medium | Buzzer beeps before starting the mechanism.
+BUZZER.02 | High | Buzzer beeps when the metal sensor detects any metal.
 
 
 
