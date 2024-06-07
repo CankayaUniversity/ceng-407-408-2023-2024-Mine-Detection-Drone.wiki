@@ -484,14 +484,48 @@ Procedure Step 1 | Start the drone and fly it near the obstacle.
 Verify | Verify that the distance sensor detects the obstacle and moves up the mechanism.
 Cleanup | Safely stop and power off the drone.
 Result | It was done without any problems.
+
+
 ## 6.16 SERVO.MOVEMENT.01
+
+Titles | Information
+-- | --
+TC_ID | SERVO.MOVEMENT.01
+Purpose | Verify the servo motor that is in the mechanism rotates clockwise.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | NRF24L01 communication modules and the arduinos must be ready.
+Setup | Pressed the button to rotate the servo motor.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Press the button to start the servo motor from the arduino that connects with the computer.
+Verify | Verify that the servo motor rotates clockwise and the mechanism going down.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.17 SERVO.MOVEMENT.02
+
+Titles | Information
+-- | --
+TC_ID | SERVO.MOVEMENT.02
+Purpose | Verify the servo motor that is in the mechanism rotates counterclockwise.
+Priority | High
+Estimated Time Needed | 2 Minutes.
+Dependency | NRF24L01 communication modules and the arduinos must be ready.
+Setup | Pressed the button to rotate the servo motor.
+Procedure Step 1 | Start the arduinos.
+Procedure Step 2 | Press the button again from the arduino that connects with the computer to rotate the servo motor counterclockwise.
+Verify | Verify that the servo motor rotates counterclockwise and the mechanism going up.
+Cleanup | Stop the arduinos.
+Result | It was done without any problems.
+
 ## 6.18 BUZZER.01
 ## 6.19 BUZZER.02
 ## 6.20 REF.BUTTON.01
 ## 6.21 SERVO.BUTTON.01
 ## 6.22 SERVO.BUTTON.02
 ## 6.23 SERVO.BUTTON.03
+
+
 ## 6.24 USER.REG.01
 
 Titles | Information
