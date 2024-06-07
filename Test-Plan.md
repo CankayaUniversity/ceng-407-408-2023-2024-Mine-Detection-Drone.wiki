@@ -5,8 +5,10 @@
   - [1.3 Terminology](#terminology)
 - [2. FEATURES TO BE TESTED](#features-to-be-tested)
   - [2.1 User Interface (UI)](#user-interface)
-  - [2.2 Drone Movement and Sensors](#drone-movement-and-sensors)
-  - [2.3 User and Password Management](#user-and-password-management)
+  - [2.2 Drone Movement](#drone-movement)
+  - [2.3 Mechanism Under The Drone and Sensors](#mechanism-under-the-drone-and-sensors)
+  - [2.4 User Management](user-management)
+  - [2.5 Communication](#communication)
 - [3. ITEM PASS/FAIL CRITERIA](#item-pass-or-fail-criteria)
   - [3.1 Exit Criteria](#exit-criteria)
 - [4. REFERENCES](#references)
@@ -17,8 +19,57 @@
       - [5.1.1.2 UI.DISPLAY_DATA](#ui-display-data)
       - [5.1.1.3 UI.DATA_MSG](#ui-data-msg)
       - [5.1.1.4 UI.DATA_SAVE](#ui-data-save)
-  - [5.2 Test Cases](#test-cases)
-
+    - [5.1.2 Test Cases](#test-cases)
+  - [5.2 Drone Movement](#drone-movement)
+    - [5.2.1. Subfeatures to be tested](#subfeatures-to-be-tested)
+      - [5.2.1.1 DRONE.MOVEMENT](#drone-movement)
+    - [5.2.2 Test Cases](#test-cases)
+  - [5.3 Mechanism Under The Drone and Sensors](#mechanism-under-the-drone-and-sensors)
+    - [5.3.1. Subfeatures to be tested](#subfeatures-to-be-tested)
+      - [5.3.1.1 DRONE.MS](#drone-ms)
+      - [5.3.1.2 DRONE.DS](#drone-ds)
+      - [5.3.1.3 SERVO.MOVEMENT](#servo-movement)
+      - [5.3.1.4 BUZZER](#buzzer)
+      - [5.3.1.5 REF.BUTTON](#ref-button)
+      - [5.3.1.6 SERVO.BUTTON](#servo-button)
+    - [5.3.2 Test Cases](#test-cases)
+  - [5.4 User Management](#user-management)
+    - [5.4.1. Subfeatures to be tested](#subfeatures-to-be-tested)
+      - [5.4.1.1 USER.REG](#user-reg)
+      - [5.4.1.2 USER.LOGIN](#user-login)
+      - [5.4.1.3 USER.DATA_ACCESS](#user-data-access)
+    - [5.4.2 Test Cases](#test-cases)
+  - [5.5 Communication](#communication)
+    - [5.5.1. Subfeatures to be tested](#subfeatures-to-be-tested)
+- [6. DETAILED TEST CASES](#detailed-test-cases)
+  - [6.1 UI.LOGIN.01](#ui-login-01)
+  - [6.2 UI.LOGIN.02](#ui-login-02)
+  - [6.3 UI.LOGIN.BTN](#ui-login-btn)
+  - [6.4 UI.DISPLAY_DATA.01(#ui-display-data-01)
+  - [6.5 UI.DISPLAY_DATA.02(#ui-display-data-02)
+  - [6.6 UI.ERROR_MSG.01(#ui-error-msg-01)
+  - [6.7 UI.DATA_SAVE.01(#ui-data-save-01)
+  - [6.8 DRONE.MOVEMENT.01(#drone-movement-01)
+  - [6.9 DRONE.MOVEMENT.02(#drone-movement-02)
+  - [6.10 DRONE.MOVEMENT.03(#drone-movement-03)
+  - [6.11 DRONE.MOVEMENT.04(#drone-movement-04)
+  - [6.12 DRONE.MOVEMENT.05(#drone-movement-05)
+  - [6.13 DRONE.MOVEMENT.06(#drone-movement-06)
+  - [6.14 DRONE.MS.01(#drone-ms-01)
+  - [6.15 DRONE.DS.01(#drone-ds-01)
+  - [6.16 SERVO.MOVEMENT.01(#servo-movement-01)
+  - [6.17 SERVO.MOVEMENT.02(#servo-movement-02)
+  - [6.18 BUZZER.01(#buzzer-01)
+  - [6.19 BUZZER.02(#buzzer-02)
+  - [6.20 REF.BUTTON.01(#ref-button-01)
+  - [6.21 SERVO.BUTTON.01(#servo-button-01)
+  - [6.22 SERVO.BUTTON.02(#servo-button-02)
+  - [6.23 SERVO.BUTTON.03(#servo-button-03)
+  - [6.24 USER.REG.01(#user-reg-01)
+  - [6.25 USER.LOGIN.01(#user-login-01)
+  - [6.26 USER.DATA_ACCESS.01(#user-data-access-01)
+  - [6.27 COM.BTW_RF.01(#com-btw-rf-01)
+  - [6.28 COM.BTW_RF.02(#com-btw-rf-02)
 
 # 1. INTRODUCTION
 
@@ -45,11 +96,17 @@ COM | Communication
 ## 2.1 User Interface (UI)
 Test the functionality of user interface components such as user login, data display, and system messages.
 
-## 2.2 Drone Movement and Sensors
-Test the drone’s movement (right, left, up, forward) and the functionality of metal and distance sensors.
+## 2.2 Drone Movement
+Test the drone’s movement (right, left, up, down, forward) and flight stable.
 
-## 2.3 User and Password Management
-Tests the user registration, login, and access to sensor data from the MySQL database.
+## 2.3 Mechanism Under The Drone and Sensors
+Test the mechanism under the drone and functionality of the metal and distance sensors.
+
+## 2.4 User Management
+Test the user registration, login, and access to sensor data from the MySQL database.
+
+## 2.5 Communication
+Test the communication between the mechanism and the user interface via NRF24L01 communication module.
 
 # 3. ITEM PASS/FAIL CRITERIA
 
@@ -60,6 +117,8 @@ Tests the user registration, login, and access to sensor data from the MySQL dat
 * All High and Medium Priority test cases passed
 
 # 4. REFERENCES
+* [1] TeamID_202319_SRS_Document
+* [2] TeamID_202319_SDD_Document
 
 # 5. TEST DESIGN SPECIFICATIONS
 
