@@ -211,11 +211,11 @@ Test the buzzer beeps.
 * BUZZER.01: Buzzer beeps before starting the mechanism.
 * BUZZER.02: Buzzer beeps when the metal sensor detects any metal.
 
-#### 5.3.1.4 REF.BUTTON
+#### 5.3.1.5 REF.BUTTON
 Test the reference button works.
 * REF.BUTTON.01: When the person who sits in front of the computer presses the reference button, the reference value of the metal change.
 
-#### 5.3.1.5 SERVO.BUTTON
+#### 5.3.1.6 SERVO.BUTTON
 Test the button that controls the servo motor works.
 * SERVO.BUTTON.01: The servo motor starts to move clockwise and the mechanism goes down after the first press.
 * SERVO.BUTTON.02: The servo motor moves only according to the data coming from the distance sensor (Lidar) after the second press.
