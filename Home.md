@@ -17,5 +17,6 @@
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/Final%20Report.pdf)
 * [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/wiki/Test-Plan)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/Project%20Poster.pdf)
+* [Youtube Video Link](https://www.youtube.com/watch?v=U0oPuW3V4Ks)
 
 
