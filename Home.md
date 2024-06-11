@@ -14,7 +14,7 @@
 * [SRS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/wiki/SRS)
 * [Web Page](https://alkatengineering.wixsite.com/alkatengineering)
 * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/wiki/SDD)
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/Project_Report.pdf)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/Final%20Report.pdf)
 * [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/wiki/Test-Plan)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Mine-Detection-Drone/blob/main/Project%20Poster.pdf)
 
